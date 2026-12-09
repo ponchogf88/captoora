@@ -1,3 +1,5 @@
+> **Actualización de ejecución:** [recibo del gestor](ESTADO_GESTOR_2026-12-09.md). Logo guardado y campaña con dos anuncios guardada como borrador. Los mínimos del gestor impidieron configurar $357 como presupuesto total: se preparó una prueba de una sola jornada con $150 diarios y máximo diario indicado de $300. La división 70/30 de este plan es propuesta histórica, no asignación aplicada. Falta facturación y publicación.
+
 # Navidad CAPTOORA · Experiencia, contenido y reservas
 **9 diciembre 2026 · decisión del fundador.**
 

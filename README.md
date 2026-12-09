@@ -16,7 +16,7 @@ Estudio fotográfico en Monterrey · **Momentos que permanecen.**
 Fotografías incluidas, entrega y agenda: confirmar antes de reservar.
 WhatsApp oficial: https://wa.me/528140050088 · dominio configurado: https://captoora.studio · ruta comercial: reservar.html.
 
-Crédito ChatGPT comprobado: **$357 MXN, no USD**. Publicación bloqueada por logo/facturación; ninguna campaña creada por este corte.
+Crédito ChatGPT comprobado: **$357 MXN, no USD**. Logo oficial guardado y campaña con dos anuncios en borrador. Falta completar facturación y publicar. [Recibo de configuración](campaigns/campana-navidad-2026/ESTADO_GESTOR_2026-12-09.md).
 
 ## Continuidad de entregas
 [FARMASI799](FARMASI_799_CONTINUAR_AQUI.md) y [estado de Farmasi](proyectos/farmasi-799/ESTADO_ACTUAL.md): Parte 1 documentada con 89 fotos; no dar por entregadas Partes 2/3.
