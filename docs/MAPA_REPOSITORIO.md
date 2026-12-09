@@ -53,3 +53,10 @@ comercial vigente:
 
 Sus precios, direcciones, fechas, descuentos y anticipos deben cotejarse contra
 `docs/ESTADO_ACTUAL.md` y `js/config.js` antes de reutilizarse.
+
+## Corte 9 diciembre 2026
+- Estado: docs/ESTADO_ACTUAL.md.
+- Auditoría de proyectos y cursos: docs/AUDITORIA_CAPTOORA_2026-12-09.md.
+- Plan comercial vigente: campaigns/campana-navidad-2026/PLAN_VENTAS_DICIEMBRE_2026.md.
+- Reserva comercial: reservar.html; home: index.html. La home tiene paquetes estáticos: js/config.js por sí solo no actualiza toda la web.
+- campana_navidad_2026.html y tablero_operativo_navidad_manychat.html son herramientas operativas históricas, no destinos publicitarios.

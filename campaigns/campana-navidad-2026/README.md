@@ -1,3 +1,12 @@
+# Campaña Navidad 2026 · CAPTOORA
+
+**Vigente desde el 9 diciembre:** [Plan de ventas de diciembre](PLAN_VENTAS_DICIEMBRE_2026.md).
+Individual $1,000 MXN / 45 min / 2 cambios. Familiar $1,600 MXN / hasta 6 personas / 60 min / hasta 2 cambios. Set blanco y dorado real.
+
+Los textos siguientes son **historial de noviembre**. La preventa de $1,500 y apartado de $500 no son oferta vigente. Reutilizar los guiones/matriz solamente después de sustituir precios, fechas y promesas por los del plan actual.
+
+---
+
 # CAMPAÑA NAVIDAD 2026 · CAPTOORA STUDIO
 ### "Set en Montura, Preventa Flash y Despegue Multimarca"
 *Vigencia de Preventa: Semana del 2 al 8 de Noviembre de 2026*

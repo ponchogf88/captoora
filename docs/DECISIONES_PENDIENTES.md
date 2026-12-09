@@ -1,5 +1,7 @@
 # CAPTOORA · Decisiones pendientes
 
+**Actualización: 9 diciembre 2026.**
+
 Solo se mueve una decisión a “resuelta” cuando existe aprobación humana explícita y se
 actualizan tanto este archivo como la fuente técnica correspondiente.
 
@@ -8,7 +10,13 @@ actualizan tanto este archivo como la fuente técnica correspondiente.
 - [ ] Definir política de cancelación y cambios de fecha.
 - [ ] Definir plazo de entrega para cada paquete.
 - [ ] Confirmar disponibilidad real antes de anunciar cupos.
-- [ ] Confirmar precio y condiciones de la sesión infantil/familiar.
+- [x] Navidad individual: $1,000 MXN, 1 persona, 45 minutos, 2 cambios; confirmado 9-dic.
+- [x] Navidad familiar: $1,600 MXN, hasta 6 personas, 60 minutos, hasta 2 cambios; confirmado 9-dic.
+- [ ] Confirmar cantidad de fotos editadas por paquete navideño.
+- [ ] Confirmar entrega, fechas/horarios y anticipo aplicable a Navidad.
+- [ ] Recuperar acceso a Chrome; cargar logo oficial y completar facturación del gestor.
+- [ ] Guardar y verificar presupuesto con techo total de $357 MXN de créditos, sin cargo adicional.
+- [ ] Verificar la landing desplegada y probar consulta real por WhatsApp.
 - [ ] Confirmar alcance, plataforma y costos de CAPTOORA Biometrics por cotización.
 
 ## Pendientes de canales
@@ -30,5 +38,5 @@ actualizan tanto este archivo como la fuente técnica correspondiente.
 
 - [x] Dirección vigente: Av. Paseo de los Álamos 165.
 - [x] Anticipo general vigente: 30%; saldo al terminar.
-- [x] Sitio vigente: `https://captoora-site.vercel.app`.
+- [x] Dominio configurado en código: `https://captoora.studio`; despliegue público pendiente de nueva comprobación.
 - [x] Oferta básica: $1,000 MXN, una hora, un set, dirección de pose y 15 fotos editadas.

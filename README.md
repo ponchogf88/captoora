@@ -1,32 +1,25 @@
-> **FARMASI799 — continuidad vigente4nov2026:** leer primero [FARMASI_799_CONTINUAR_AQUI.md](FARMASI_799_CONTINUAR_AQUI.md). Incluye148prompts históricos completos, recetas locales realmente utilizadas, bitácora,799fuentes y143aprobadas. No usar los antiguos scripts/horarios del repo como autorización para regenerar caras, etiquetas o relanzar la noche.
+# CAPTOORA
+Estudio fotográfico en Monterrey · **Momentos que permanecen.**
 
-# Captoora
+## Continuar aquí · 9 diciembre 2026
+- [Estado actual](docs/ESTADO_ACTUAL.md): paquetes y bloqueos vigentes.
+- [Auditoría de proyectos, cursos y ramas](docs/AUDITORIA_CAPTOORA_2026-12-09.md).
+- [Campaña navideña: experiencia, ganchos, guion y presupuesto](campaigns/campana-navidad-2026/PLAN_VENTAS_DICIEMBRE_2026.md).
+- [Decisiones pendientes](docs/DECISIONES_PENDIENTES.md).
+- [Mapa documental](docs/MAPA_REPOSITORIO.md) y [reglas para agentes](AGENTS.md).
 
-Estudio fotográfico en Monterrey. *Momentos que permanecen.*
+| Experiencia Navidad | Precio MXN | Incluye |
+| --- | ---: | --- |
+| Individual | $1,000 | 1 persona, 45 min, 2 cambios |
+| Familiar | $1,600 | Hasta 6 personas, 60 min, hasta 2 cambios |
 
-> **Estado vigente:** consulta primero [`docs/ESTADO_ACTUAL.md`](docs/ESTADO_ACTUAL.md).
-> Los documentos con fechas anteriores se conservan como historial y no sustituyen esa fuente.
+Fotografías incluidas, entrega y agenda: confirmar antes de reservar.
+WhatsApp oficial: https://wa.me/528140050088 · dominio configurado: https://captoora.studio · ruta comercial: reservar.html.
 
-## Accesos operativos
+Crédito ChatGPT comprobado: **$357 MXN, no USD**. Publicación bloqueada por logo/facturación; ninguna campaña creada por este corte.
 
-- Sitio vigente verificado: <https://captoora-site.vercel.app>
-- WhatsApp Business: <https://wa.me/528140050088>
-- Dirección: Av. Paseo de los Álamos 165, Colinas de San Jerónimo, Monterrey, N.L., CP 64630
-- Atención: con cita
+## Continuidad de entregas
+[FARMASI799](FARMASI_799_CONTINUAR_AQUI.md) y [estado de Farmasi](proyectos/farmasi-799/ESTADO_ACTUAL.md): Parte 1 documentada con 89 fotos; no dar por entregadas Partes 2/3.
 
-El antiguo sitio `ponchogf88.github.io/captoora` devuelve 404 y no debe utilizarse en
-bios, anuncios ni mensajes comerciales.
-
-## Fuente única
-
-- [`docs/ESTADO_ACTUAL.md`](docs/ESTADO_ACTUAL.md): datos comerciales y operativos vigentes.
-- [`docs/MAPA_REPOSITORIO.md`](docs/MAPA_REPOSITORIO.md): qué carpeta manda y cuáles son respaldos.
-- [`docs/DECISIONES_PENDIENTES.md`](docs/DECISIONES_PENDIENTES.md): decisiones aún no aprobadas.
-- [`CONTINUAR_EN_OTRA_COMPUTADORA.md`](CONTINUAR_EN_OTRA_COMPUTADORA.md): instrucciones de continuidad.
-- [`AGENTS.md`](AGENTS.md): reglas para agentes que trabajen en el repositorio.
-
-## Regla de seguridad
-
-El repositorio es privado. No deben versionarse contraseñas, tokens, sesiones completas,
-fotografías RAW ni datos de pago. Las referencias privadas deben apuntar a una fuente con
-control de acceso, sin copiar su contenido sensible al repositorio.
+## Custodia
+No versionar secretos, datos de pago, expedientes de clientes o rollos RAW. Verificar la visibilidad real del repositorio antes de añadir material interno; no asumir que es privado porque un documento histórico lo diga.

@@ -13,9 +13,9 @@ window.CAPTOORA = {
   // Si hay un evento con fecha, cambia estos textos aquí.
   event: {
     show: true,
-    kicker: "El estudio está abierto",
-    title: "Agenda tu sesión.",
-    whatToDo: "Escríbeme por WhatsApp: qué quieres (sesión fotográfica o renta del estudio), qué día y cuántas personas. Te confirmo y te mando la ubicación.",
+    kicker: "Navidad en CAPTOORA",
+    title: "Esta Navidad, salgan todos en la foto.",
+    whatToDo: "Vive una experiencia navideña en nuestro set blanco y dorado. Escríbenos NAVIDAD, cuántas personas vendrían y qué fecha les gustaría.",
     when: "Tú eliges el día. Lo cuadramos por WhatsApp.",
     how: "30% de anticipo por transferencia. El resto, al terminar.",
     address: "Av. Paseo de los Álamos 165, Colinas de San Jerónimo, Monterrey, N.L., CP 64630",
@@ -41,6 +41,37 @@ window.CAPTOORA = {
   // Para promos: price = precio de promo, regularPrice = precio tachado, promoLabel = texto.
   // Cuando acabe la promo, borra regularPrice y promoLabel y pon el precio normal en price.
   packages: [
+{
+  "name": "Navidad en familia",
+  "price": 1600,
+  "unit": "60 minutos",
+  "featured": true,
+  "badge": "Hasta 6 personas",
+  "desc": "Compartan un momento bonito en nuestro set navideño blanco y dorado.",
+  "items": [
+    "Hasta 6 personas",
+    "60 minutos de sesión",
+    "Hasta 2 cambios de vestuario",
+    "Consulta fotografías incluidas, entrega y fecha antes de reservar"
+  ],
+  "cta": "Vivir Navidad en familia",
+  "waMessage": "Hola CAPTOORA, NAVIDAD FAMILIAR: me interesa la experiencia de $1,600 para hasta 6 personas, 60 minutos y hasta 2 cambios. ¿Qué fotos incluye y qué fechas tienen?"
+},
+{
+  "name": "Navidad individual",
+  "price": 1000,
+  "unit": "45 minutos",
+  "badge": "Una experiencia para ti",
+  "desc": "Regálate un recuerdo de esta Navidad en CAPTOORA.",
+  "items": [
+    "1 persona",
+    "45 minutos de sesión",
+    "2 cambios de vestuario",
+    "Consulta fotografías incluidas, entrega y fecha antes de reservar"
+  ],
+  "cta": "Quiero mi experiencia navideña",
+  "waMessage": "Hola CAPTOORA, NAVIDAD INDIVIDUAL: me interesa la experiencia de $1,000, 45 minutos y 2 cambios. ¿Qué fotos incluye y qué fechas tienen?"
+},
     { name: "Clónate con inteligencia artificial", price: null, priceLabel: "Cotización personalizada",
       badge: "CAPTOORA Biometrics", secondary: true,
       desc: "Sesiones piloto de clon digital. Tu presencia frente a cámara, preparada en estudio. Te guiamos para grabar el material de tu clon digital con iluminación profesional, encuadre cuidado y voz clara.",
@@ -63,14 +94,6 @@ window.CAPTOORA = {
       items: ["Tres escenarios diferentes", "Softbox, cicloramas, fondos y luces profesionales", "Baño, espejos y pantallas", "Internet y climatización", "Sonido envolvente", "Atención personalizada y opción a exterior", "Apartas por WhatsApp"],
       cta: "Rentar una hora",
       waMessage: "Hola, quiero rentar el estudio por una hora." },
-    // Sesión infantil / familiar: precio y promo vecinos SIN confirmar.
-    // Cuando estén: pon price: 1000 (número) y llena neighborPromo; borra priceLabel.
-    { name: "Sesión infantil / familiar", price: null, priceLabel: "Precio y promo vecinos: pregunta por WhatsApp",
-      neighborPromo: "", badge: "Set de otoño", secondary: true,
-      desc: "Set de temporada para peques y familia: Pumpkin Patch, Halloween y Día de Muertos. Parque justo afuera para fotos con luz natural + estudio.",
-      items: ["Set de otoño: Pumpkin Patch, Halloween, Día de Muertos", "Exterior en el parque + interior en el estudio", "Te dirijo: los peques juegan, yo capturo", "Promo para vecinos y familias de kínders cercanos"],
-      cta: "Preguntar por la sesión infantil",
-      waMessage: "Hola Captoora, quiero info de la sesión infantil / familiar de otoño (precio y promo vecinos)." },
     { name: "Sesión básica", price: 1000, unit: "1 hora",
       items: ["1 set con luces", "Te dirijo la pose", "15 fotos editadas"] },
     { name: "Video por encargo", price: 1200, unit: "por video",

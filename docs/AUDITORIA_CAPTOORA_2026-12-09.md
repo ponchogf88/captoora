@@ -37,3 +37,6 @@ La home contiene precios estáticos y no depende enteramente de js/config.js. Lo
 La API señala visibilidad pública, aunque documentos históricos dicen privado. No se añadió el inventario amplio de rutas al repositorio. No se modificó visibilidad, acceso ni otros repositorios.
 
 Validación local: parseo HTML, sintaxis JavaScript de páginas y configuración; importes, duración y enlaces al WhatsApp oficial. La interrupción de Chrome impidió vista móvil y comprobación del despliegue. No se comprobaron galerías, cursos externos ni ventas en plataformas.
+
+## Actualización autorizada
+El fundador autorizó expresamente actualizar la página principal conservando sus álbumes y testimonios actuales en el repositorio público. Se alinean home, reserva y configuración con los paquetes navideños. El inventario amplio de rutas privadas queda excluido. Pendiente comprobar despliegue público y completar el gestor de anuncios.

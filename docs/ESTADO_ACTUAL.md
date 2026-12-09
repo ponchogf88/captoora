@@ -21,7 +21,7 @@ La cantidad de fotografías editadas, entrega y agenda se confirman antes de res
 - [Decisiones pendientes](DECISIONES_PENDIENTES.md).
 
 ## Alcance técnico de este corte
-La nueva página y plan se guardaron en main. La home, reservar.html y js/config.js conservan versiones anteriores; el cambio amplio fue bloqueado por revisión automática al incluir álbumes/testimonios existentes en una página de un repositorio público. No dirigir anuncios a ofertas anteriores. El despliegue público aún debe comprobarse.
+La nueva página, home, reservar.html, js/config.js y plan se actualizaron en main con autorización expresa del fundador, conservando los álbumes y testimonios existentes. Las ofertas navideñas se alinearon a $1,000 individual y $1,600 familiar. El despliegue público aún debe comprobarse.
 
 La publicación en el gestor de anuncios sigue bloqueada por configuración de cuenta y acceso interrumpido a Chrome. No se creó campaña activa ni se consumieron créditos en esta intervención.
 
