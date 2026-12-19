@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAPTOORA · Influencers Agency · Contratos, Configuración y Gestión de Proyectos</title>
+  <meta name="description" content="División exclusiva Captoora Influencers Agency en Monterrey. Contratos y cesión de imagen, configuración de talento y marcas, gestión de proyectos y portafolios autorizados en Pixieset.">
+  <link rel="canonical" href="https://captoora.studio/captoora_influencers_agency">
+
+  <!-- GOOGLE FONTS: SYNCOPATE, SYNE & SPACE GROTESK -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :root {
+      --bg: #000000;
+      --bg-deep: #030508;
+      --card-bg: rgba(12, 14, 20, 0.9);
+      --card-soft: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.14);
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --cyan: #00d4ff;
+      --amber: #f59e0b;
+      --lime: #CCFF00;
+      --danger: #f87171;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --font-display: 'Syncopate', -apple-system, sans-serif;
+      --font-body: 'Syne', -apple-system, sans-serif;
+      --font-mono: 'Space Grotesk', monospace;
+    }
+
+    ::selection {
+      background: var(--lime);
+      color: #000;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      min-height: 100vh;
+      line-height: 1.55;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(245, 158, 11, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(0, 212, 255, 0.06) 0%, transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(204, 255, 0, 0.04) 0%, transparent 48%),
+        linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    /* ==========================================================================
+       TOP DOCK
+       ========================================================================== */
+    .top-dock {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      min-height: 76px;
+      padding: 10px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 5000;
+      backdrop-filter: blur(22px);
+      background: rgba(3, 5, 8, 0.86);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo-img {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      padding: 3px;
+      border: 1.5px solid rgba(204, 255, 0, 0.5);
+      background: radial-gradient(circle, rgba(204, 255, 0, 0.14) 0%, rgba(0, 0, 0, 0.75) 80%);
+      object-fit: contain;
+      filter: drop-shadow(0 0 14px rgba(204, 255, 0, 0.4));
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: #fff;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand-wordmark .lit-a {
+      color: var(--lime);
+      text-shadow: 0 0 12px rgba(204, 255, 0, 0.9), 0 0 24px rgba(204, 255, 0, 0.5);
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-top: 3px;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 9px 15px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      transition: all 0.22s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .nav-pill:hover {
+      border-color: #fff;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-pill--cyan {
+      background: rgba(0, 212, 255, 0.1);
+      color: var(--cyan);
+      border-color: rgba(0, 212, 255, 0.45);
+    }
+
+    .nav-pill--cyan:hover {
+      background: rgba(0, 212, 255, 0.2);
+      border-color: var(--cyan);
+    }
+
+    .nav-pill--wa {
+      background: var(--lime);
+      color: #000;
+      border-color: var(--lime);
+      box-shadow: 0 0 22px rgba(204, 255, 0, 0.35);
+    }
+
+    .nav-pill--wa:hover {
+      background: #fff;
+      border-color: #fff;
+      color: #000;
+    }
+
+    /* ==========================================================================
+       CONTAINER & COMMON
+       ========================================================================== */
+    .page-shell {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 108px 24px 72px;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.6px;
+      text-transform: uppercase;
+      color: var(--amber);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.2rem, 2.6vw, 1.85rem);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .section-note {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 560px;
+    }
+
+    .btn {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn:hover {
+      border-color: #fff;
+      background: rgba(255, 255, 255, 0.14);
+      transform: translateY(-1px);
+    }
+
+    .btn--lime {
+      background: var(--lime);
+      border-color: var(--lime);
+      color: #000;
+      box-shadow: 0 0 24px rgba(204, 255, 0, 0.3);
+    }
+
+    .btn--lime:hover {
+      background: #fff;
+      border-color: #fff;
+      color: #000;
+    }
+
+    .btn--amber {
+      background: rgba(245, 158, 11, 0.16);
+      border-color: rgba(245, 158, 11, 0.6);
+      color: var(--amber);
+    }
+
+    .btn--amber:hover {
+      background: var(--amber);
+      color: #000;
+    }
+
+    .btn--cyan {
+      background: rgba(0, 212, 255, 0.14);
+      border-color: rgba(0, 212, 255, 0.55);
+      color: var(--cyan);
+    }
+
+    .btn--cyan:hover {
+      background: var(--cyan);
+      color: #000;
+    }
+
+    .btn--danger {
+      background: rgba(248, 113, 113, 0.12);
+      border-color: rgba(248, 113, 113, 0.45);
+      color: var(--danger);
+    }
+
+    .btn--danger:hover {
+      background: var(--danger);
+      color: #000;
+    }
+
+    .btn--sm {
+      padding: 8px 13px;
+      font-size: 11px;
+    }
+
+    /* ==========================================================================
+       HERO FOTOGRÁFICO (LEY VISUAL CAPTOORA)
+       ========================================================================== */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 32px;
+      align-items: center;
+      padding: 36px;
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: radial-gradient(circle at top left, rgba(245, 158, 11, 0.08) 0%, rgba(10, 12, 18, 0.95) 60%);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85);
+      margin-bottom: 56px;
+      overflow: hidden;
+    }
+
+    .hero-copy h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.8vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 14px 0 12px;
+    }
+
+    .hero-copy h1 span {
+      color: var(--lime);
+      text-shadow: 0 0 24px rgba(204, 255, 0, 0.35);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 16px;
+    }
+
+    .hero-desc {
+      color: #cbd5e1;
+      font-size: 16px;
+      max-width: 58ch;
+      margin-bottom: 22px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .meta-chip {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: #e2e8f0;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-visual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .hero-photo-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #07090e;
+      aspect-ratio: 3 / 4;
+    }
+
+    .hero-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .hero-photo-caption {
+      position: absolute;
+      inset: auto 10px 10px 10px;
+      background: rgba(3, 5, 8, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(10px);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #f8fafc;
+    }
+
+    /* ==========================================================================
+       5 PORTAFOLIOS AUTORIZADOS (PIXIESET)
+       ========================================================================== */
+    .portfolio-section {
+      margin-bottom: 64px;
+    }
+
+    .pixieset-note {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(0, 212, 255, 0.35);
+      background: rgba(0, 212, 255, 0.08);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: #cffafe;
+      margin-bottom: 22px;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .portfolio-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.24s ease, border-color 0.24s ease;
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--amber);
+    }
+
+    .portfolio-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      background: #05070b;
+      overflow: hidden;
+    }
+
+    .portfolio-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .portfolio-media--contain img {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .portfolio-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(3, 5, 8, 0.86);
+      border: 1px solid rgba(204, 255, 0, 0.55);
+      color: var(--lime);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+    }
+
+    .portfolio-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .portfolio-body h3 {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .portfolio-body p {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       ACCESSIBLE TABS (MODERN WEB GUIDANCE)
+       ========================================================================== */
+    .workspace-section {
+      margin-bottom: 64px;
+    }
+
+    .tablist {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: inline proximity;
+      scrollbar-width: none;
+      border-bottom: 1px solid var(--border);
+      gap: 4px;
+      margin-bottom: 0;
+    }
+
+    .tablist::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tablist [role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      background: transparent;
+      border: none;
+      padding: 16px 22px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .tablist [role="tab"]:hover {
+      color: #fff;
+    }
+
+    .tablist [role="tab"]:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: -2px;
+    }
+
+    .tablist [role="tab"][aria-selected="true"] {
+      color: var(--lime);
+    }
+
+    .tablist [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--lime);
+    }
+
+    /* No padding, border, margin, or background on [role="tabpanel"] directly
+       so hidden="until-found" does not paint an empty strip. */
+    .tab-panel-inner {
+      margin-top: 24px;
+      padding: 28px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+    }
+
+    /* ==========================================================================
+       CARDS, FORMS, DETAILS & TABLES
+       ========================================================================== */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .subcard {
+      padding: 22px;
+      border-radius: 18px;
+      border: 1px solid var(--border-soft);
+      background: var(--card-soft);
+    }
+
+    .subcard h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subcard p.muted {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    details.contract-box {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.35);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+
+    details.contract-box summary {
+      padding: 14px 16px;
+      cursor: pointer;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    details.contract-box summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.contract-box summary::after {
+      content: "+";
+      color: var(--lime);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    details.contract-box[open] summary::after {
+      content: "−";
+    }
+
+    details.contract-box .contract-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid var(--border-soft);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: #cbd5e1;
+      line-height: 1.65;
+    }
+
+    details.contract-box .contract-body ul {
+      padding-left: 18px;
+      margin-top: 10px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field--full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(3, 5, 8, 0.9);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: #fff;
+      transition: border-color 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+
+    .field textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .preview-box {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px dashed rgba(204, 255, 0, 0.45);
+      background: rgba(0, 0, 0, 0.5);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .status-toast {
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--lime);
+      min-height: 18px;
+    }
+
+    /* CHECKLIST */
+    .checklist {
+      display: grid;
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: rgba(0, 0, 0, 0.35);
+      cursor: pointer;
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--lime);
+      flex-shrink: 0;
+    }
+
+    .check-item span {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+
+    .check-item small {
+      display: block;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      margin-top: 2px;
+    }
+
+    /* PROJECT BOARD */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 22px 0 16px;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: var(--lime);
+      border-color: var(--lime);
+      color: #000;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .project-card {
+      padding: 18px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    .project-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .badge--stage {
+      border-color: rgba(0, 212, 255, 0.5);
+      color: var(--cyan);
+      background: rgba(0, 212, 255, 0.1);
+    }
+
+    .badge--example {
+      border-color: rgba(245, 158, 11, 0.55);
+      color: var(--amber);
+      background: rgba(245, 158, 11, 0.1);
+    }
+
+    .badge--ref {
+      border-color: rgba(204, 255, 0, 0.45);
+      color: var(--lime);
+      background: rgba(204, 255, 0, 0.08);
+    }
+
+    .project-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      display: grid;
+      gap: 4px;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding-top: 28px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      display: grid;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE
+       ========================================================================== */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .top-dock {
+        padding: 10px 14px;
+        flex-wrap: wrap;
+      }
+      .brand-wordmark {
+        font-size: 14px;
+        letter-spacing: 3px;
+      }
+      .nav-actions {
+        width: 100%;
+        justify-content: flex-start;
+      }
+      .nav-pill {
+        font-size: 10px;
+        padding: 7px 11px;
+      }
+      .page-shell {
+        padding: 132px 14px 56px;
+      }
+      .tab-panel-inner {
+        padding: 18px;
+      }
+    }
+
+    /* ==========================================================================
+       PRINT (PDF DE FICHA DE CONTRATO)
+       ========================================================================== */
+    @media print {
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .top-dock,
+      .hero,
+      .portfolio-section,
+      .tablist,
+      #panel-configuracion,
+      #panel-proyectos,
+      .no-print,
+      footer {
+        display: none !important;
+      }
+      .page-shell {
+        padding: 0 !important;
+      }
+      .tab-panel-inner {
+        border: none !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        color: #000 !important;
+        padding: 0 !important;
+      }
+      .preview-box {
+        border: 1px solid #000 !important;
+        background: #fff !important;
+        color: #000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP DOCK -->
+  <header class="top-dock">
+    <a href="index.html" class="brand-wrap" aria-label="Volver al inicio de Captoora Studio">
+      <img src="assets/captoora_logo_circle_centered.png" alt="Logo Captoora Studio" class="brand-logo-img">
+      <div class="brand-text">
+        <div class="brand-wordmark">CAPTOOR<span class="lit-a">A</span></div>
+        <div class="brand-sub">Influencers Agency</div>
+      </div>
+    </a>
+
+    <nav class="nav-actions" aria-label="Navegación principal">
+      <a href="index.html" class="nav-pill">← Inicio</a>
+      <a href="captoora_biometrics.html" class="nav-pill nav-pill--cyan">✦ Biometrics</a>
+      <a href="https://wa.me/528140050088?text=Hola%20Captoora%20Influencers%20Agency%2C%20quiero%20informaci%C3%B3n%20sobre%20contratos%2C%20configuraci%C3%B3n%20y%20gesti%C3%B3n%20de%20proyectos." target="_blank" rel="noopener" class="nav-pill nav-pill--wa">
+        WhatsApp 81 4005 0088
+      </a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <!-- HERO FOTOGRÁFICO -->
+    <section class="hero" aria-label="Captoora Influencers Agency">
+      <div class="hero-copy">
+        <div class="kicker">✦ División Exclusiva · Captoora.studio</div>
+        <h1>Influencers <span>Agency</span></h1>
+        <div class="hero-subtitle">Contratos · Configuración · Gestión de Proyectos</div>
+        <p class="hero-desc">
+          Centro operativo oficial para representar creadores, formalizar campañas con marcas y coordinar cada producción desde el brief hasta la entrega en Pixieset en Colinas de San Jerónimo, Monterrey.
+        </p>
+        <div class="hero-meta">
+          <span class="meta-chip">📍 Colinas de San Jerónimo, Monterrey, N.L.</span>
+          <span class="meta-chip">📱 WhatsApp 81 4005 0088</span>
+          <span class="meta-chip">📸 @captoora.studio</span>
+        </div>
+        <div class="hero-cta-row">
+          <a href="#workspace" class="btn btn--lime">Abrir panel de trabajo ↓</a>
+          <button type="button" class="btn btn--amber" id="hero-channel-btn">Unirse al Canal de WhatsApp</button>
+          <a href="https://wa.me/528140050088?text=Hola%20Captoora%20Influencers%20Agency%2C%20soy%20marca%20o%20influencer%20y%20quiero%20agendar%20una%20llamada." target="_blank" rel="noopener" class="btn btn--cyan">Contacto 81 4005 0088</a>
+        </div>
+        <div class="status-toast" id="channel-btn-msg" aria-live="polite"></div>
+      </div>
+
+      <div class="hero-visual-grid">
+        <figure class="hero-photo-card">
+          <img src="assets/media_jpg/FARMASI_CPT_0728_LULU_ESTUDIO_PRO.jpg" alt="Retrato editorial de estudio Captoora — Sesión Farmasi">
+          <figcaption class="hero-photo-caption">Sesión Farmasi · Estudio</figcaption>
+        </figure>
+        <figure class="hero-photo-card">
+          <img src="assets/media_jpg/FARMASI_CPT_0554_BRENDA_ESTUDIO_PRO.jpg" alt="Retrato profesional de estudio Captoora — Referencia editorial">
+          <figcaption class="hero-photo-caption">Dirección de Marca · MTY</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 PORTAFOLIOS AUTORIZADOS EN PIXIESET -->
+    <section class="portfolio-section" aria-labelledby="portfolio-heading">
+      <div class="section-head">
+        <div>
+          <div class="kicker">✦ Portafolios Oficiales Autorizados</div>
+          <h2 id="portfolio-heading">Pixieset · Cuenta Hermana</h2>
+        </div>
+        <p class="section-note">
+          Las galerías completas en alta resolución viven en Pixieset (<strong>alfonsogf.88@gmail.com</strong>). Las fotos de sesión no se archivan en discos locales.
+        </p>
+      </div>
+
+      <div class="pixieset-note">
+        <span>ℹ️</span>
+        <span>
+          <strong>Estado de enlaces:</strong> No se incluyen URLs inventadas. Pega el enlace real de cada colección de Pixieset en la pestaña <strong>Configuración</strong> para activar los botones directos. Mientras tanto, cada tarjeta muestra una referencia visual existente del repositorio o del set y abre solicitud por WhatsApp 81 4005 0088.
+        </span>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+        <article class="portfolio-card" data-portfolio-key="navidad_coyote">
+          <div class="portfolio-media portfolio-media--contain">
+            <img src="assets/media_jpg/escenario-1.jpg" alt="Escenario de estudio Captoora — referencia temporal de set para Sesión de Navidad Coyote">
+            <span class="portfolio-tag">Pixieset Oficial</span>
+          </div>
+          <div class="portfolio-body">
+            <div>
+              <h3>Sesión de Navidad Coyote</h3>
+              <p>Referencia de set local. Colección autorizada en Pixieset (alfonsogf.88@gmail.com).</p>
+            </div>
+            <a class="btn btn--sm btn--amber js-portfolio-link" data-portfolio-key="navidad_coyote" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20de%20Pixieset%20de%20la%20Sesi%C3%B3n%20de%20Navidad%20Coyote." target="_blank" rel="noopener">Solicitar galería →</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-portfolio-key="linkedin">
+          <div class="portfolio-media">
+            <img src="assets/media_jpg/FARMASI_CPT_0554_BRENDA_ESTUDIO_PRO.jpg" alt="Retrato de estudio Captoora — referencia temporal para Sesión LinkedIn">
+            <span class="portfolio-tag">Pixieset Oficial</span>
+          </div>
+          <div class="portfolio-body">
+            <div>
+              <h3>Sesión LinkedIn</h3>
+              <p>Referencia editorial local. Colección autorizada en Pixieset (alfonsogf.88@gmail.com).</p>
+            </div>
+            <a class="btn btn--sm btn--amber js-portfolio-link" data-portfolio-key="linkedin" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20de%20Pixieset%20de%20la%20Sesi%C3%B3n%20LinkedIn." target="_blank" rel="noopener">Solicitar galería →</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-portfolio-key="farmasi">
+          <div class="portfolio-media">
+            <img src="assets/media_jpg/FARMASI_CPT_0728_LULU_ESTUDIO_PRO.jpg" alt="Retrato de Sesión Farmasi en estudio Captoora">
+            <span class="portfolio-tag">Pixieset Oficial</span>
+          </div>
+          <div class="portfolio-body">
+            <div>
+              <h3>Sesión Farmasi</h3>
+              <p>Vista previa real del repo. Colección completa autorizada en Pixieset (alfonsogf.88@gmail.com).</p>
+            </div>
+            <a class="btn btn--sm btn--amber js-portfolio-link" data-portfolio-key="farmasi" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20de%20Pixieset%20de%20la%20Sesi%C3%B3n%20Farmasi." target="_blank" rel="noopener">Solicitar galería →</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-portfolio-key="deportivo">
+          <div class="portfolio-media">
+            <img src="assets/biometrics_athlete_rimlight.jpg" alt="Fotografía deportiva con iluminación rim light en Captoora">
+            <span class="portfolio-tag">Pixieset Oficial</span>
+          </div>
+          <div class="portfolio-body">
+            <div>
+              <h3>Deportivo</h3>
+              <p>Vista previa real del repo. Colección completa autorizada en Pixieset (alfonsogf.88@gmail.com).</p>
+            </div>
+            <a class="btn btn--sm btn--amber js-portfolio-link" data-portfolio-key="deportivo" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20de%20Pixieset%20del%20portafolio%20Deportivo." target="_blank" rel="noopener">Solicitar galería →</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-portfolio-key="gala">
+          <div class="portfolio-media">
+            <img src="assets/media_jpg/FARMASI_CPT_0845_GRUPAL_4x5.jpg" alt="Fotografía grupal de estudio Captoora — referencia temporal para Gala">
+            <span class="portfolio-tag">Pixieset Oficial</span>
+          </div>
+          <div class="portfolio-body">
+            <div>
+              <h3>Gala</h3>
+              <p>Referencia grupal local. Colección completa autorizada en Pixieset (alfonsogf.88@gmail.com).</p>
+            </div>
+            <a class="btn btn--sm btn--amber js-portfolio-link" data-portfolio-key="gala" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20de%20Pixieset%20del%20portafolio%20Gala." target="_blank" rel="noopener">Solicitar galería →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ESPACIO DE TRABAJO · 3 PESTAÑAS EXCLUSIVAS -->
+    <section class="workspace-section" id="workspace" aria-labelledby="workspace-heading">
+      <div class="section-head">
+        <div>
+          <div class="kicker">✦ Operación Interna · Agencia</div>
+          <h2 id="workspace-heading">Contratos · Configuración · Gestión de Proyectos</h2>
+        </div>
+        <p class="section-note">
+          Usa las pestañas o las flechas del teclado para moverte entre las tres áreas operativas de Captoora Influencers Agency.
+        </p>
+      </div>
+
+      <div class="tablist" role="tablist" aria-label="Influencers Agency">
+        <button type="button" role="tab" id="tab-contratos" aria-selected="true" tabindex="0" data-panel="panel-contratos">
+          Contratos
+        </button>
+        <button type="button" role="tab" id="tab-configuracion" aria-selected="false" tabindex="-1" data-panel="panel-configuracion">
+          Configuración
+        </button>
+        <button type="button" role="tab" id="tab-proyectos" aria-selected="false" tabindex="-1" data-panel="panel-proyectos">
+          Gestión de Proyectos
+        </button>
+      </div>
+
+      <!-- PANEL 1 · CONTRATOS -->
+      <div role="tabpanel" id="panel-contratos" aria-labelledby="tab-contratos" tabindex="0">
+        <div class="tab-panel-inner">
+          <div class="two-col">
+            <div class="subcard no-print">
+              <h3>📄 Plantillas Legales Base</h3>
+              <p class="muted">
+                Basadas en los instrumentos oficiales del repositorio (<code>CONTRATO_COLABORACION_Y_LIBERACION_IMAGEN_CAPTOORA.md</code> y <code>CONTRATOS_POLITICAS_Y_TERMINOS.md</code>). Para firma electrónica móvil, usa <strong>Pixieset Studio Manager &gt; Contracts</strong>.
+              </p>
+
+              <details class="contract-box" open>
+                <summary>1. Contrato de Talento / Colaboración e Imagen (LFDA)</summary>
+                <div class="contract-body">
+                  <p>Para creadores, embajadoras y modelos bajo modalidad TFP (intercambio profesional), campaña remunerada o representación.</p>
+                  <ul>
+                    <li><strong>Contraprestación:</strong> Publicación acordada (historia, Reel o TikTok) en los 5 días hábiles posteriores a la entrega, con etiqueta obligatoria a <strong>@captoora.studio</strong> y ubicación Monterrey, N.L.</li>
+                    <li><strong>Testimonio:</strong> Consentimiento expreso, libre e informado para grabación en audio y video.</li>
+                    <li><strong>Licencia de imagen:</strong> Fundada en los arts. 87 y 88 de la Ley Federal del Derecho de Autor (uso en web, portafolio, redes y pauta digital). No se permite uso difamatorio o ilícito.</li>
+                    <li><strong>Entrega:</strong> Enlace privado en alta resolución vía Pixieset dentro del plazo acordado.</li>
+                    <li><strong>Jurisdicción:</strong> Tribunales competentes de Monterrey, Nuevo León.</li>
+                  </ul>
+                </div>
+              </details>
+
+              <details class="contract-box">
+                <summary>2. Acuerdo de Campaña con Marcas</summary>
+                <div class="contract-body">
+                  <p>Para marcas, empresas y clientes comerciales que contratan producción en estudio + gestión de influencers.</p>
+                  <ul>
+                    <li><strong>Objeto y brief:</strong> Paquete, locación (San Jerónimo o exterior), talentos participantes y entregables exactos.</li>
+                    <li><strong>Anticipo y liquidación:</strong> 50% de anticipo no reembolsable para bloqueo de agenda y talento; 50% restante al cierre de disparos, previo a la galería de pre-selección.</li>
+                    <li><strong>Reagendamiento:</strong> Aviso mínimo de 48 horas antes de la fecha pactada. Avisos tardíos o No Show generan penalización administrativa del 20%.</li>
+                    <li><strong>Plazos de entrega:</strong> Pre-selección en 48 h hábiles; entrega final retocada en 3 a 5 días hábiles por Pixieset.</li>
+                    <li><strong>Derechos de pauta / whitelisting:</strong> Duración, canales permitidos y exclusividad se especifican en la carátula de cada campaña.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+
+            <div class="subcard">
+              <h3 class="no-print">⚡ Generador de Ficha de Contrato</h3>
+              <p class="muted no-print">Genera el resumen formal listo para copiar, imprimir en PDF o enviar al WhatsApp 81 4005 0088.</p>
+
+              <form id="contract-form" class="no-print">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="c-role">Rol</label>
+                    <select id="c-role">
+                      <option value="Influencer / Creador">Influencer / Creador</option>
+                      <option value="Marca / Cliente Comercial">Marca / Cliente Comercial</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="c-mode">Modalidad</label>
+                    <select id="c-mode">
+                      <option value="TFP (Intercambio profesional)">TFP (Intercambio profesional)</option>
+                      <option value="Campaña pagada">Campaña pagada</option>
+                      <option value="Representación de talento">Representación de talento</option>
+                    </select>
+                  </div>
+                  <div class="field field--full">
+                    <label for="c-name">Nombre completo o razón social</label>
+                    <input id="c-name" type="text" placeholder="Ej. Nombre de la creadora o empresa">
+                  </div>
+                  <div class="field">
+                    <label for="c-handle">Handle @</label>
+                    <input id="c-handle" type="text" placeholder="@usuario">
+                  </div>
+                  <div class="field">
+                    <label for="c-date">Vigencia / Fecha</label>
+                    <input id="c-date" type="date">
+                  </div>
+                  <div class="field">
+                    <label for="c-fee">Monto o intercambio</label>
+                    <input id="c-fee" type="text" placeholder="Ej. Intercambio editorial / $12,000 MXN">
+                  </div>
+                  <div class="field">
+                    <label for="c-portfolio">Portafolio de referencia</label>
+                    <select id="c-portfolio">
+                      <option value="Sesión de Navidad Coyote">Sesión de Navidad Coyote</option>
+                      <option value="Sesión LinkedIn">Sesión LinkedIn</option>
+                      <option value="Sesión Farmasi">Sesión Farmasi</option>
+                      <option value="Deportivo">Deportivo</option>
+                      <option value="Gala">Gala</option>
+                    </select>
+                  </div>
+                  <div class="field field--full">
+                    <label for="c-deliverables">Entregables</label>
+                    <textarea id="c-deliverables" placeholder="Ej. 1 sesión en estudio (2 sets), 10 fotos retocadas en Pixieset, 1 Reel + 2 historias etiquetando a @captoora.studio"></textarea>
+                  </div>
+                </div>
+              </form>
+
+              <div class="preview-box" id="contract-preview" aria-live="polite"></div>
+
+              <div class="btn-row no-print">
+                <button type="button" class="btn btn--lime btn--sm" id="copy-contract-btn">Copiar ficha</button>
+                <button type="button" class="btn btn--sm" id="print-contract-btn">Imprimir / Guardar PDF</button>
+                <a class="btn btn--cyan btn--sm" id="wa-contract-link" href="#" target="_blank" rel="noopener">Enviar a WhatsApp 81 4005 0088</a>
+              </div>
+              <div class="status-toast no-print" id="contract-toast" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL 2 · CONFIGURACIÓN -->
+      <div role="tabpanel" id="panel-configuracion" aria-labelledby="tab-configuracion" hidden="until-found">
+        <div class="tab-panel-inner">
+          <div class="two-col">
+            <div class="subcard">
+              <h3>✅ Checklist de Alta (Influencers &amp; Marcas)</h3>
+              <p class="muted">El progreso se guarda automáticamente en este navegador.</p>
+              <div class="checklist" id="onboarding-checklist">
+                <label class="check-item">
+                  <input type="checkbox" data-check="media_kit">
+                  <span>Media Kit actualizado<small>Presentación, nicho, audiencia principal y colaboraciones previas.</small></span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" data-check="metricas">
+                  <span>Métricas verificadas<small>Capturas reales de alcance, interacción y demografía de los últimos 30 días.</small></span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" data-check="tarifa_base">
+                  <span>Tarifa base / esquema comercial<small>Definir si opera en TFP, fee fijo, comisión o paquete híbrido.</small></span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" data-check="autorizacion_imagen">
+                  <span>Autorización de imagen firmada<small>Contrato LFDA o firma digital en Pixieset Studio Manager.</small></span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" data-check="handles_oficiales">
+                  <span>Handles oficiales confirmados<small>Etiqueta obligatoria @captoora.studio en Instagram y TikTok.</small></span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" data-check="pixieset_link">
+                  <span>Enlace de entrega Pixieset verificado<small>Colección activa en cuenta hermana alfonsogf.88@gmail.com.</small></span>
+                </label>
+              </div>
+              <div class="btn-row">
+                <button type="button" class="btn btn--sm" id="reset-checklist-btn">Reiniciar checklist</button>
+              </div>
+            </div>
+
+            <div class="subcard">
+              <h3>🔗 Enlaces Oficiales (Configuración Local)</h3>
+              <p class="muted">Pega aquí la URL real del Canal de WhatsApp y las 5 colecciones autorizadas de Pixieset (alfonsogf.88@gmail.com). Solo se aceptan enlaces <code>https://</code>.</p>
+
+              <form id="links-form">
+                <div class="form-grid">
+                  <div class="field field--full">
+                    <label for="cfg-wa-channel">URL del Canal de WhatsApp (CAPTOORA · Influencers Agency)</label>
+                    <input id="cfg-wa-channel" type="url" placeholder="https://whatsapp.com/channel/...">
+                  </div>
+                  <div class="field field--full">
+                    <label for="cfg-px-navidad">Pixieset · Sesión de Navidad Coyote</label>
+                    <input id="cfg-px-navidad" type="url" placeholder="https://...">
+                  </div>
+                  <div class="field field--full">
+                    <label for="cfg-px-linkedin">Pixieset · Sesión LinkedIn</label>
+                    <input id="cfg-px-linkedin" type="url" placeholder="https://...">
+                  </div>
+                  <div class="field field--full">
+                    <label for="cfg-px-farmasi">Pixieset · Sesión Farmasi</label>
+                    <input id="cfg-px-farmasi" type="url" placeholder="https://...">
+                  </div>
+                  <div class="field field--full">
+                    <label for="cfg-px-deportivo">Pixieset · Deportivo</label>
+                    <input id="cfg-px-deportivo" type="url" placeholder="https://...">
+                  </div>
+                  <div class="field field--full">
+                    <label for="cfg-px-gala">Pixieset · Gala</label>
+                    <input id="cfg-px-gala" type="url" placeholder="https://...">
+                  </div>
+                </div>
+                <div class="btn-row">
+                  <button type="submit" class="btn btn--lime btn--sm">Guardar configuración local</button>
+                </div>
+              </form>
+              <div class="status-toast" id="links-toast" aria-live="polite"></div>
+
+              <h3 style="margin-top: 26px;">💬 Accesos Rápidos · WhatsApp 81 4005 0088</h3>
+              <div class="btn-row">
+                <a class="btn btn--sm btn--amber" href="https://wa.me/528140050088?text=Hola%20Captoora%20Influencers%20Agency%2C%20quiero%20dar%20de%20alta%20mi%20perfil%20como%20influencer." target="_blank" rel="noopener">Alta de Influencer</a>
+                <a class="btn btn--sm btn--amber" href="https://wa.me/528140050088?text=Hola%20Captoora%20Influencers%20Agency%2C%20necesito%20revisar%20un%20contrato%20de%20colaboraci%C3%B3n%20o%20campa%C3%B1a." target="_blank" rel="noopener">Solicitud de Contrato</a>
+                <a class="btn btn--sm btn--cyan" href="https://wa.me/528140050088?text=Hola%20Captoora%20Influencers%20Agency%2C%20soy%20marca%20y%20quiero%20cotizar%20una%20campa%C3%B1a%20con%20creadores." target="_blank" rel="noopener">Cotización para Marca</a>
+                <a class="btn btn--sm" href="https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20oficial%20del%20canal%20CAPTOORA%20Influencers%20Agency." target="_blank" rel="noopener">Pedir Enlace al Canal</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL 3 · GESTIÓN DE PROYECTOS -->
+      <div role="tabpanel" id="panel-proyectos" aria-labelledby="tab-proyectos" hidden="until-found">
+        <div class="tab-panel-inner">
+          <div class="subcard">
+            <h3>➕ Registrar Proyecto o Campaña</h3>
+            <p class="muted">Tablero local (persistido en <code>localStorage</code>). Ideal para controlar avances antes de compartir estatus por WhatsApp Business 81 4005 0088.</p>
+
+            <form id="project-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="p-name">Nombre del proyecto</label>
+                  <input id="p-name" type="text" required placeholder="Ej. Campaña Lanzamiento Q1">
+                </div>
+                <div class="field">
+                  <label for="p-influencer">Influencer / Creador</label>
+                  <input id="p-influencer" type="text" required placeholder="Ej. @creadora">
+                </div>
+                <div class="field">
+                  <label for="p-brand">Marca / Cliente</label>
+                  <input id="p-brand" type="text" required placeholder="Ej. Marca Monterrey">
+                </div>
+                <div class="field">
+                  <label for="p-portfolio">Portafolio de referencia</label>
+                  <select id="p-portfolio">
+                    <option value="Sesión de Navidad Coyote">Sesión de Navidad Coyote</option>
+                    <option value="Sesión LinkedIn">Sesión LinkedIn</option>
+                    <option value="Sesión Farmasi">Sesión Farmasi</option>
+                    <option value="Deportivo">Deportivo</option>
+                    <option value="Gala">Gala</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="p-stage">Etapa</label>
+                  <select id="p-stage">
+                    <option value="Brief">Brief</option>
+                    <option value="Contrato">Contrato</option>
+                    <option value="Configuración">Configuración</option>
+                    <option value="Producción en Set">Producción en Set</option>
+                    <option value="Edición / Pixieset">Edición / Pixieset</option>
+                    <option value="Aprobación">Aprobación</option>
+                    <option value="Publicado">Publicado</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="p-due">Fecha compromiso</label>
+                  <input id="p-due" type="date">
+                </div>
+                <div class="field field--full">
+                  <label for="p-notes">Notas</label>
+                  <textarea id="p-notes" placeholder="Entregables, vestuario, horarios o enlace a Pixieset..."></textarea>
+                </div>
+              </div>
+              <div class="btn-row">
+                <button type="submit" class="btn btn--lime btn--sm">Agregar proyecto</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-chips" id="stage-filters" role="group" aria-label="Filtrar proyectos por etapa"></div>
+            <button type="button" class="btn btn--danger btn--sm" id="clear-examples-btn">Limpiar ejemplos</button>
+          </div>
+
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>CAPTOORA · INFLUENCERS AGENCY // Colinas de San Jerónimo, Monterrey, N.L. // WhatsApp 81 4005 0088</div>
+      <div>Portafolios oficiales en Pixieset (alfonsogf.88@gmail.com) · @captoora.studio</div>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      const WA_NUMBER = '528140050088';
+      const STAGES = [
+        'Brief',
+        'Contrato',
+        'Configuración',
+        'Producción en Set',
+        'Edición / Pixieset',
+        'Aprobación',
+        'Publicado'
+      ];
+
+      const STORAGE_KEYS = {
+        links: 'captoora_ia_links_v1',
+        checklist: 'captoora_ia_checklist_v1',
+        projects: 'captoora_ia_projects_v1'
+      };
+
+      const PORTFOLIO_LABELS = {
+        navidad_coyote: 'Sesión de Navidad Coyote',
+        linkedin: 'Sesión LinkedIn',
+        farmasi: 'Sesión Farmasi',
+        deportivo: 'Deportivo',
+        gala: 'Gala'
+      };
+
+      const safeGetJSON = (key, fallback) => {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch {
+          return fallback;
+        }
+      };
+
+      const safeSetJSON = (key, val) => {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch {
+          /* ignore storage quota errors */
+        }
+      };
+
+      const sanitizeHttpsUrl = (value) => {
+        const trimmed = (value || '').trim();
+        if (!trimmed) return '';
+        try {
+          const parsed = new URL(trimmed);
+          return parsed.protocol === 'https:' ? parsed.toString() : '';
+        } catch {
+          return '';
+        }
+      };
+
+      const buildWaUrl = (text) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+
+      /* ----------------------------------------------------------------------
+         1. ACCESSIBLE TABS (MODERN WEB GUIDANCE)
+         ---------------------------------------------------------------------- */
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function selectTab(targetTab, focusTab = false) {
+        const targetPanelId = targetTab.dataset.panel;
+        tabs.forEach((tab) => {
+          const active = tab === targetTab;
+          tab.setAttribute('aria-selected', String(active));
+          tab.setAttribute('tabindex', active ? '0' : '-1');
+        });
+        panels.forEach((panel) => {
+          const active = panel.id === targetPanelId;
+          if (active) {
+            panel.hidden = false;
+            panel.setAttribute('tabindex', '0');
+          } else {
+            panel.setAttribute('hidden', 'until-found');
+            panel.removeAttribute('tabindex');
+          }
+        });
+        targetTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        if (focusTab) targetTab.focus();
+      }
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => selectTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (index + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (index - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = tabs.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            selectTab(tabs[nextIdx], true);
+          }
+        });
+      });
+
+      panels.forEach((panel) => {
+        panel.addEventListener('beforematch', () => {
+          const matchingTab = tabs.find((t) => t.dataset.panel === panel.id);
+          if (matchingTab) selectTab(matchingTab);
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         2. CONTRACT GENERATOR
+         ---------------------------------------------------------------------- */
+      const cFields = {
+        role: document.getElementById('c-role'),
+        mode: document.getElementById('c-mode'),
+        name: document.getElementById('c-name'),
+        handle: document.getElementById('c-handle'),
+        date: document.getElementById('c-date'),
+        fee: document.getElementById('c-fee'),
+        portfolio: document.getElementById('c-portfolio'),
+        deliverables: document.getElementById('c-deliverables')
+      };
+      const contractPreview = document.getElementById('contract-preview');
+      const waContractLink = document.getElementById('wa-contract-link');
+      const contractToast = document.getElementById('contract-toast');
+
+      function getContractText() {
+        return [
+          'CAPTOORA · INFLUENCERS AGENCY — FICHA DE CONTRATO (BORRADOR)',
+          '------------------------------------------------------------',
+          `Rol: ${cFields.role.value}`,
+          `Modalidad: ${cFields.mode.value}`,
+          `Nombre / Razón social: ${cFields.name.value.trim() || '[Pendiente]'}`,
+          `Handle @: ${cFields.handle.value.trim() || '[Pendiente]'}`,
+          `Vigencia / Fecha: ${cFields.date.value || '[Por definir]'}`,
+          `Monto o intercambio: ${cFields.fee.value.trim() || '[Por definir]'}`,
+          `Portafolio de referencia: ${cFields.portfolio.value} (Pixieset alfonsogf.88@gmail.com)`,
+          `Entregables: ${cFields.deliverables.value.trim() || '[Pendiente]'}`,
+          '------------------------------------------------------------',
+          'Ubicación: Colinas de San Jerónimo, Monterrey, N.L.',
+          'Etiqueta oficial: @captoora.studio · WhatsApp: 81 4005 0088',
+          'Firma digital recomendada: Pixieset Studio Manager > Contracts'
+        ].join('\n');
+      }
+
+      function refreshContract() {
+        const text = getContractText();
+        contractPreview.textContent = text;
+        waContractLink.href = buildWaUrl(text);
+      }
+
+      Object.values(cFields).forEach((el) => {
+        el.addEventListener('input', refreshContract);
+        el.addEventListener('change', refreshContract);
+      });
+      refreshContract();
+
+      document.getElementById('copy-contract-btn').addEventListener('click', async () => {
+        const text = getContractText();
+        try {
+          await navigator.clipboard.writeText(text);
+          contractToast.textContent = 'Ficha copiada al portapapeles.';
+        } catch {
+          contractToast.textContent = 'No se pudo copiar automáticamente; selecciona el texto y copia manualmente.';
+        }
+      });
+
+      document.getElementById('print-contract-btn').addEventListener('click', () => {
+        window.print();
+      });
+
+      /* ----------------------------------------------------------------------
+         3. CONFIGURACIÓN: CHECKLIST + ENLACES OFICIALES
+         ---------------------------------------------------------------------- */
+      const checklistBoxes = Array.from(document.querySelectorAll('#onboarding-checklist input[type="checkbox"]'));
+      const savedChecks = safeGetJSON(STORAGE_KEYS.checklist, {});
+      checklistBoxes.forEach((box) => {
+        box.checked = Boolean(savedChecks[box.dataset.check]);
+        box.addEventListener('change', () => {
+          const state = {};
+          checklistBoxes.forEach((b) => { state[b.dataset.check] = b.checked; });
+          safeSetJSON(STORAGE_KEYS.checklist, state);
+        });
+      });
+
+      document.getElementById('reset-checklist-btn').addEventListener('click', () => {
+        checklistBoxes.forEach((b) => { b.checked = false; });
+        safeSetJSON(STORAGE_KEYS.checklist, {});
+      });
+
+      const linkInputs = {
+        waChannel: document.getElementById('cfg-wa-channel'),
+        navidad_coyote: document.getElementById('cfg-px-navidad'),
+        linkedin: document.getElementById('cfg-px-linkedin'),
+        farmasi: document.getElementById('cfg-px-farmasi'),
+        deportivo: document.getElementById('cfg-px-deportivo'),
+        gala: document.getElementById('cfg-px-gala')
+      };
+      const linksToast = document.getElementById('links-toast');
+      const heroChannelBtn = document.getElementById('hero-channel-btn');
+      const channelBtnMsg = document.getElementById('channel-btn-msg');
+
+      function applyLinksToUI(cfg) {
+        document.querySelectorAll('.js-portfolio-link').forEach((anchor) => {
+          const key = anchor.dataset.portfolioKey;
+          const safeUrl = sanitizeHttpsUrl(cfg[key]);
+          if (safeUrl) {
+            anchor.href = safeUrl;
+            anchor.textContent = 'Abrir en Pixieset →';
+          } else {
+            const label = PORTFOLIO_LABELS[key] || key;
+            anchor.href = buildWaUrl(`Hola Captoora, compárteme el enlace de Pixieset de ${label}.`);
+            anchor.textContent = 'Solicitar galería →';
+          }
+        });
+      }
+
+      const savedLinks = safeGetJSON(STORAGE_KEYS.links, {});
+      Object.entries(linkInputs).forEach(([key, input]) => {
+        if (savedLinks[key]) input.value = savedLinks[key];
+      });
+      applyLinksToUI(savedLinks);
+
+      document.getElementById('links-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nextCfg = {};
+        let invalidCount = 0;
+        Object.entries(linkInputs).forEach(([key, input]) => {
+          const raw = input.value.trim();
+          if (!raw) {
+            nextCfg[key] = '';
+            return;
+          }
+          const clean = sanitizeHttpsUrl(raw);
+          if (clean) {
+            nextCfg[key] = clean;
+          } else {
+            invalidCount += 1;
+          }
+        });
+        safeSetJSON(STORAGE_KEYS.links, nextCfg);
+        applyLinksToUI(nextCfg);
+        linksToast.textContent = invalidCount > 0
+          ? 'Se guardaron los enlaces válidos. Revisa los que no inicien con https://.'
+          : 'Configuración guardada localmente en este navegador.';
+      });
+
+      heroChannelBtn.addEventListener('click', () => {
+        const current = safeGetJSON(STORAGE_KEYS.links, {});
+        const channelUrl = sanitizeHttpsUrl(current.waChannel);
+        if (channelUrl) {
+          window.open(channelUrl, '_blank', 'noopener');
+          channelBtnMsg.textContent = '';
+          return;
+        }
+        const configTab = document.getElementById('tab-configuracion');
+        selectTab(configTab, false);
+        document.getElementById('workspace').scrollIntoView({ behavior: 'smooth' });
+        linkInputs.waChannel.focus();
+        channelBtnMsg.textContent = 'Aún no se pega la URL del Canal de WhatsApp. Agrégala en Configuración.';
+      });
+
+      /* ----------------------------------------------------------------------
+         4. GESTIÓN DE PROYECTOS (LOCALSTORAGE)
+         ---------------------------------------------------------------------- */
+      const DEFAULT_PROJECTS = [
+        {
+          id: 'ex-1',
+          example: true,
+          name: 'Campaña Creadoras Monterrey',
+          influencer: '@ejemplo_creadora',
+          brand: 'Marca de Ejemplo',
+          portfolio: 'Sesión Farmasi',
+          stage: 'Contrato',
+          due: '',
+          notes: 'Tarjeta de ejemplo editable: confirmar firma en Pixieset Studio Manager.'
+        },
+        {
+          id: 'ex-2',
+          example: true,
+          name: 'Editorial Ejecutivo LinkedIn',
+          influencer: '@ejemplo_ejecutivo',
+          brand: 'Firma de Ejemplo',
+          portfolio: 'Sesión LinkedIn',
+          stage: 'Edición / Pixieset',
+          due: '',
+          notes: 'Tarjeta de ejemplo editable: preparar colección privada en alfonsogf.88@gmail.com.'
+        }
+      ];
+
+      let projects = safeGetJSON(STORAGE_KEYS.projects, null);
+      if (!Array.isArray(projects)) {
+        projects = DEFAULT_PROJECTS;
+        safeSetJSON(STORAGE_KEYS.projects, projects);
+      }
+
+      let activeFilter = 'Todas';
+      const stageFiltersEl = document.getElementById('stage-filters');
+      const projectsGridEl = document.getElementById('projects-grid');
+
+      function renderFilters() {
+        stageFiltersEl.replaceChildren();
+        ['Todas', ...STAGES].forEach((stage) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'chip-btn';
+          btn.textContent = stage;
+          btn.setAttribute('aria-pressed', String(activeFilter === stage));
+          btn.addEventListener('click', () => {
+            activeFilter = stage;
+            renderFilters();
+            renderProjects();
+          });
+          stageFiltersEl.appendChild(btn);
+        });
+      }
+
+      function renderProjects() {
+        projectsGridEl.replaceChildren();
+        const visible = activeFilter === 'Todas'
+          ? projects
+          : projects.filter((p) => p.stage === activeFilter);
+
+        if (visible.length === 0) {
+          const empty = document.createElement('p');
+          empty.className = 'section-note';
+          empty.textContent = 'No hay proyectos registrados en esta etapa.';
+          projectsGridEl.appendChild(empty);
+          return;
+        }
+
+        visible.forEach((proj) => {
+          const card = document.createElement('article');
+          card.className = 'project-card';
+
+          const top = document.createElement('div');
+
+          const badges = document.createElement('div');
+          badges.className = 'project-badges';
+
+          const stageBadge = document.createElement('span');
+          stageBadge.className = 'badge badge--stage';
+          stageBadge.textContent = proj.stage;
+          badges.appendChild(stageBadge);
+
+          const refBadge = document.createElement('span');
+          refBadge.className = 'badge badge--ref';
+          refBadge.textContent = proj.portfolio;
+          badges.appendChild(refBadge);
+
+          if (proj.example) {
+            const exBadge = document.createElement('span');
+            exBadge.className = 'badge badge--example';
+            exBadge.textContent = 'Ejemplo editable';
+            badges.appendChild(exBadge);
+          }
+
+          const title = document.createElement('h3');
+          title.style.marginTop = '10px';
+          title.textContent = proj.name;
+
+          const meta = document.createElement('div');
+          meta.className = 'project-meta';
+          meta.style.marginTop = '8px';
+
+          const rowInf = document.createElement('span');
+          rowInf.textContent = `Creador: ${proj.influencer}`;
+          const rowBrand = document.createElement('span');
+          rowBrand.textContent = `Marca: ${proj.brand}`;
+          meta.append(rowInf, rowBrand);
+
+          if (proj.due) {
+            const rowDue = document.createElement('span');
+            rowDue.textContent = `Compromiso: ${proj.due}`;
+            meta.appendChild(rowDue);
+          }
+
+          if (proj.notes) {
+            const rowNotes = document.createElement('span');
+            rowNotes.style.color = '#cbd5e1';
+            rowNotes.style.marginTop = '4px';
+            rowNotes.textContent = proj.notes;
+            meta.appendChild(rowNotes);
+          }
+
+          top.append(badges, title, meta);
+
+          const actions = document.createElement('div');
+          actions.className = 'btn-row';
+
+          const stageIdx = STAGES.indexOf(proj.stage);
+          if (stageIdx < STAGES.length - 1) {
+            const nextBtn = document.createElement('button');
+            nextBtn.type = 'button';
+            nextBtn.className = 'btn btn--lime btn--sm';
+            nextBtn.textContent = 'Avanzar etapa →';
+            nextBtn.addEventListener('click', () => {
+              proj.stage = STAGES[stageIdx + 1];
+              safeSetJSON(STORAGE_KEYS.projects, projects);
+              renderProjects();
+            });
+            actions.appendChild(nextBtn);
+          }
+
+          const waText = [
+            `Avance Captoora Influencers Agency`,
+            `Proyecto: ${proj.name}`,
+            `Creador: ${proj.influencer}`,
+            `Marca: ${proj.brand}`,
+            `Etapa actual: ${proj.stage}`,
+            `Referencia Pixieset: ${proj.portfolio}`,
+            proj.due ? `Fecha compromiso: ${proj.due}` : '',
+            proj.notes ? `Notas: ${proj.notes}` : ''
+          ].filter(Boolean).join('\n');
+
+          const waBtn = document.createElement('a');
+          waBtn.className = 'btn btn--cyan btn--sm';
+          waBtn.href = buildWaUrl(waText);
+          waBtn.target = '_blank';
+          waBtn.rel = 'noopener';
+          waBtn.textContent = 'Compartir WA';
+          actions.appendChild(waBtn);
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'btn btn--danger btn--sm';
+          delBtn.textContent = 'Eliminar';
+          delBtn.addEventListener('click', () => {
+            projects = projects.filter((item) => item.id !== proj.id);
+            safeSetJSON(STORAGE_KEYS.projects, projects);
+            renderProjects();
+          });
+          actions.appendChild(delBtn);
+
+          card.append(top, actions);
+          projectsGridEl.appendChild(card);
+        });
+      }
+
+      document.getElementById('project-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const item = {
+          id: `proj-${Date.now()}`,
+          example: false,
+          name: document.getElementById('p-name').value.trim(),
+          influencer: document.getElementById('p-influencer').value.trim(),
+          brand: document.getElementById('p-brand').value.trim(),
+          portfolio: document.getElementById('p-portfolio').value,
+          stage: document.getElementById('p-stage').value,
+          due: document.getElementById('p-due').value,
+          notes: document.getElementById('p-notes').value.trim()
+        };
+        if (!item.name || !item.influencer || !item.brand) return;
+        projects.unshift(item);
+        safeSetJSON(STORAGE_KEYS.projects, projects);
+        e.target.reset();
+        renderProjects();
+      });
+
+      document.getElementById('clear-examples-btn').addEventListener('click', () => {
+        projects = projects.filter((p) => !p.example);
+        safeSetJSON(STORAGE_KEYS.projects, projects);
+        renderProjects();
+      });
+
+      renderFilters();
+      renderProjects();
+    })();
+  </script>
+</body>
+</html>

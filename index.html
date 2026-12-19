@@ -2072,9 +2072,9 @@
        RESPONSIVE ADAPTATIONS
        ========================================================================== */
     @media (max-width: 768px) {
-      .top-nav { padding: 0 20px; }
+      .top-nav { padding: 10px 16px; height: auto; flex-wrap: wrap; gap: 10px; }
       .brand-wordmark { font-size: 16px; }
-      .nav-actions { gap: 8px; }
+      .nav-actions { gap: 8px; flex-wrap: wrap; }
       .nav-pill-btn { padding: 7px 12px; font-size: 10px; }
       .hud-overlay { padding: 86px 20px 20px; }
       .vortex-container { height: 500px; }
@@ -2636,6 +2636,17 @@
       <span class="agy-tooltip">Biometrics Lab</span>
     </a>
 
+    <!-- 6b. Influencers Agency -->
+    <a href="captoora_influencers_agency.html" class="agy-dock-btn" id="dock-btn-influencers" title="Influencers Agency" style="color: #f59e0b;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+      </svg>
+      <span class="agy-tooltip">Influencers Agency</span>
+    </a>
+
     <div class="agy-dock-divider"></div>
 
     <!-- 7. Crear un espacio (+) / Agendar Sesión (⌘B) -->
@@ -2689,6 +2700,11 @@
       <!-- CAPTOORA BIOMETRICS LAB LINK -->
       <a href="captoora_biometrics.html" class="nav-pill-btn" style="background: rgba(0, 240, 255, 0.12); color: var(--cyan); border: 1px solid rgba(0, 240, 255, 0.45); box-shadow: 0 0 16px rgba(0, 240, 255, 0.25);" title="Ver experiencia interactiva Captoora Biometrics">
         <span>✦ BIOMETRICS</span>
+      </a>
+
+      <!-- CAPTOORA INFLUENCERS AGENCY LINK -->
+      <a href="captoora_influencers_agency.html" class="nav-pill-btn" style="background: rgba(245, 158, 11, 0.14); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.5); box-shadow: 0 0 16px rgba(245, 158, 11, 0.25);" title="Abrir pestaña exclusiva Captoora Influencers Agency: Contratos, Configuración y Gestión de Proyectos">
+        <span>✦ INFLUENCERS AGENCY</span>
       </a>
 
       <!-- BOTÓN TOGGLE DE SONIDO (OBTURADOR NIKON Z9 DISPARABLE) -->
@@ -3675,6 +3691,27 @@
           </div>
           <a href="captoora_biometrics.html" class="pkg-action-btn" style="border-color: var(--cyan); color: #000; background: var(--cyan); font-weight: 800; box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);">
             ✦ Entrar al Biometrics Lab →
+          </a>
+        </div>
+
+        <!-- 6. Captoora Influencers Agency -->
+        <div class="pkg-glass-card" style="border-color: rgba(245, 158, 11, 0.5); box-shadow: 0 0 30px rgba(245, 158, 11, 0.14);">
+          <div class="pkg-pill-badge" style="background: var(--amber); color: #000; font-weight: 800;">División Exclusiva</div>
+          <div class="pkg-card-content" style="position: relative; z-index: 2;">
+            <img src="assets/media_jpg/FARMASI_CPT_0728_LULU_ESTUDIO_PRO.jpg" alt="Retrato editorial Captoora — Influencers Agency" style="width: 100%; height: 150px; object-fit: cover; object-position: top center; border-radius: 12px; margin-bottom: 14px; display: block;">
+            <div class="pkg-title" style="color: var(--amber);">Influencers Agency</div>
+            <div style="font-family: var(--font-mono); font-size: 0.85rem; color: #fde68a; margin-bottom: 12px; line-height: 1.45;">
+              Contratos · Configuración · Gestión de Proyectos
+            </div>
+            <ul class="pkg-features">
+              <li>Contratos y cesión de imagen (LFDA)</li>
+              <li>Configuración de talento y marcas</li>
+              <li>Gestión de campañas y entregables</li>
+              <li>Portafolios autorizados en Pixieset</li>
+            </ul>
+          </div>
+          <a href="captoora_influencers_agency.html" class="pkg-action-btn" style="border-color: var(--amber); color: #000; background: var(--amber); font-weight: 800; box-shadow: 0 0 20px rgba(245, 158, 11, 0.35); position: relative; z-index: 2;">
+            ✦ Entrar a Influencers Agency →
           </a>
         </div>
       </div>
@@ -4973,6 +5010,7 @@
       { cat: 'Submarcas', title: '🪐 Captoora Studio 3D (San Jerónimo)', action: () => window.location.href = 'captoora_studio.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Signature (Fotografía de Autor)', action: () => window.location.href = 'captoora_signature.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Biometrics Lab (Bio-Óptica & Física)', action: () => window.location.href = 'captoora_biometrics.html' },
+      { cat: 'Submarcas', title: '✦ Influencers Agency (Contratos · Configuración · Gestión)', action: () => window.location.href = 'captoora_influencers_agency.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Corp (Branding Ejecutivo & B2B)', action: () => window.location.href = 'captoora_corp.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Pop (Moda & Generación Z)', action: () => window.location.href = 'captoora_pop.html' },
       { cat: 'Portafolio', title: '📸 Álbum 01 · 1- Sesión 2025 (Personal Branding)', action: () => scrollToAgySection('inside-camera-stage') },
