@@ -31,7 +31,7 @@ import subprocess
 import threading
 from pathlib import Path
 from datetime import datetime
-from http.server import HTTPServer, SimpleHTTPRequestHandler
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 import urllib.request
 import urllib.error
@@ -69,6 +69,10 @@ STATE = {
         "human_intent": "Estudio con Flash"
     }
 }
+
+CAPTURE_LOCK = threading.Lock()
+_DETECT_CACHE = {"at": 0.0}
+DETECT_CACHE_TTL = 30.0
 
 SCENE_PRESETS = {
     "FONDO_BORROSO": {
@@ -168,7 +172,7 @@ def apply_camera_preset_usb(preset_key: str) -> dict:
 
 
 
-def detect_camera():
+def _detect_camera_uncached():
     """Detecta la Canon EOS 7D Mark II (o cualquier DSLR/Mirrorless conectada por USB)."""
     if OS_NAME == "Darwin":
         # En macOS liberamos primero el proceso PTPCamera que secuestra el USB al conectar el UGREEN
@@ -228,6 +232,15 @@ def detect_camera():
     return STATE
 
 
+def detect_camera(force=False):
+    """Cached detection (30s): no USB re-search per shot/status. Force only after failure."""
+    now = time.time()
+    if not force and now - _DETECT_CACHE["at"] < DETECT_CACHE_TTL:
+        return STATE
+    _DETECT_CACHE["at"] = now
+    return _detect_camera_uncached()
+
+
 def extract_optical_telemetry(img_path: Path) -> dict:
     """Analiza la fotografía recién tomada: EXIF real, histograma, foco/nitidez, iluminación Key/Fill y encuadre."""
     telemetry = {
@@ -257,6 +270,7 @@ def extract_optical_telemetry(img_path: Path) -> dict:
     try:
         with Image.open(img_path) as im:
             telemetry["width"], telemetry["height"] = im.size
+            im.thumbnail((800, 800))  # análisis sobre copia reducida, no foto completa
 
             # 1. Extraer EXIF si existe
             exif_data = getattr(im, "_getexif", lambda: None)()
@@ -361,6 +375,14 @@ def call_gemini_vision_director(img_path: Path, telemetry: dict) -> str:
 
     try:
         img_bytes = img_path.read_bytes()
+        if PIL_AVAILABLE:
+            try:
+                import io
+                with Image.open(img_path) as _im:
+                    _im = _im.convert("RGB"); _im.thumbnail((1024, 1024))
+                    _buf = io.BytesIO(); _im.save(_buf, "JPEG", quality=82); img_bytes = _buf.getvalue()
+            except Exception:
+                pass
         b64_img = base64.b64encode(img_bytes).decode("utf-8")
         prompt = (
             "Eres Argon, el director de fotografía y asistente de cámara en vivo de Alfonso en Captoora Studio. "
@@ -439,20 +461,29 @@ def build_director_voice_feedback(telemetry: dict, img_path: Path) -> str:
 
 def register_new_shot(img_path: Path, trigger_source: str = "VOZ / USB") -> dict:
     """Registra una foto recién capturada o detectada en el Hot-Folder y genera su diagnóstico."""
-    telemetry = extract_optical_telemetry(img_path)
-    voice_text = build_director_voice_feedback(telemetry, img_path)
-
+    # Responder ya: telemetría + Gemini en segundo plano, no bloquean el busy.
     shot_record = {
         "id": f"shot_{int(time.time() * 1000)}",
         "filename": img_path.name,
         "url": f"/sesiones_tether/{img_path.name}?t={int(time.time()*1000)}",
         "trigger_source": trigger_source,
-        "telemetry": telemetry,
-        "voice_feedback": voice_text,
+        "telemetry": {"filename": img_path.name, "pending": True},
+        "voice_feedback": "",
+        "analysis_pending": True,
     }
     STATE["shots"].insert(0, shot_record)
     STATE["shots"] = STATE["shots"][:30]
     STATE["last_shot_file"] = img_path.name
+    def _analyze():
+        t0 = time.time()
+        try:
+            telemetry = extract_optical_telemetry(img_path)
+            shot_record["telemetry"] = telemetry
+            shot_record["voice_feedback"] = build_director_voice_feedback(telemetry, img_path)
+        finally:
+            shot_record["analysis_pending"] = False
+            print(f"[tether] análisis {img_path.name}: {time.time()-t0:.2f}s", flush=True)
+    threading.Thread(target=_analyze, daemon=True).start()
 
     # Si estamos en macOS, también podemos hablar con la voz nativa si el navegador no tiene el foco
     return shot_record
@@ -576,7 +607,16 @@ class ArgonTetherHandler(SimpleHTTPRequestHandler):
 
         if parsed.path == "/api/shoot":
             source = payload.get("source", "COMANDO DE VOZ")
-            result = trigger_camera_shutter(source_label=source)
+            if not CAPTURE_LOCK.acquire(blocking=False):
+                self._send_json({"ok": False, "error": "Captura en curso"}, status=409); return
+            try:
+                _t0 = time.time()
+                result = trigger_camera_shutter(source_label=source)
+                print(f"[tether] disparo total: {time.time()-_t0:.2f}s ok={result.get('ok')}", flush=True)
+                if not result.get("ok"):
+                    _DETECT_CACHE["at"] = 0.0  # re-buscar cámara solo tras fallo
+            finally:
+                CAPTURE_LOCK.release()
             self._send_json(result)
             return
 
@@ -638,14 +678,14 @@ def main():
     actual_port = None
     for p in candidates:
         try:
-            server = HTTPServer(("127.0.0.1", p), ArgonTetherHandler)
+            server = ThreadingHTTPServer(("127.0.0.1", p), ArgonTetherHandler)
             actual_port = p
             break
         except OSError:
             continue
 
     if not server:
-        server = HTTPServer(("127.0.0.1", 0), ArgonTetherHandler)
+        server = ThreadingHTTPServer(("127.0.0.1", 0), ArgonTetherHandler)
         actual_port = server.server_port
 
     detect_camera()
