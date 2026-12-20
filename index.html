@@ -186,19 +186,6 @@
     }
 
     /* ==========================================================================
-       GLOBAL ANTIGRAVITY 2.0 INTERACTIVE PARTICLE RING FIELD (FULL PAGE)
-       ========================================================================== */
-    #agy-global-particles-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: 1;
-      pointer-events: none;
-      display: block;
-    }
-
-    /* ==========================================================================
        5-ACT SCROLL CONTAINER (#story-stage)
        Pins the 3D scene across 500vh of smooth scroll
        ========================================================================== */
@@ -851,6 +838,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top center;
       display: block;
       pointer-events: none;
     }
@@ -972,6 +960,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top center;
       display: block;
       transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -1900,6 +1889,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top center;
       display: block;
       transition: transform 0.6s ease;
     }
@@ -2049,6 +2039,7 @@
       margin-left: -10%;
       margin-top: -10%;
       object-fit: cover;
+      object-position: top center;
       transition: transform 0.1s linear;
       will-change: transform;
     }
@@ -2557,9 +2548,6 @@
 </head>
 <body>
 
-  <!-- GLOBAL ANTIGRAVITY 2.0 INTERACTIVE PARTICLE RING FIELD -->
-  <canvas id="agy-global-particles-canvas" aria-hidden="true"></canvas>
-
   <!-- STROBE FLASH BURST LAYER (ACT 3 - 150ms PURE WHITE FLASH) -->
   <div id="flash-screen"></div>
 
@@ -2893,63 +2881,63 @@
       <div class="reel-carousel-container" id="reels-viewport">
         <div class="reel-track" id="index-reel-track">
 
-          <!-- REEL 1: FARMASI STUDIO REAL (CPT_0550) -->
-          <div class="reel-card" data-index="0" onclick="openLightbox('assets/media_jpg/IG_CPT_0550_4x5.jpg', 'Álbum 13 · Retrato Ejecutivo en Estudio Real (CPT_0550)', 'Nikon Z · 85mm f/1.8 S · Telón Físico Captoora Studio')">
-            <img src="assets/media_jpg/IG_CPT_0550_4x5.jpg" alt="Retrato Ejecutivo Captoora Studio">
+          <!-- REEL 1: GALA EDITORIAL · VESTIDO VINO (PRIMERA FOTO PRINCIPAL) -->
+          <div class="reel-card" data-index="0" onclick="openLightbox('https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400', 'Gala Editorial · Vestido Vino (Entrega Oficial)', 'Portafolio Autorizado · Retoque Final · Pixieset / Google Drive')">
+            <img src="https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400" alt="Gala Editorial Vestido Vino Captoora Studio">
             <div class="reel-overlay">
-              <span class="reel-tag">CAPTOORA CORP // ESTUDIO REAL</span>
-              <div class="reel-name">Presencia Ejecutiva · CPT_0550</div>
-              <span class="reel-meta">Nikon Z · 85mm f/1.8 S · 0% IA</span>
+              <span class="reel-tag">GALA // ENTREGA OFICIAL</span>
+              <div class="reel-name">Gala Editorial · Vestido Vino</div>
+              <span class="reel-meta">Captoora Studio · Retoque Final</span>
             </div>
           </div>
 
-          <!-- REEL 2: RUFINO TAMAYO -->
-          <div class="reel-card" data-index="1" onclick="openLightbox('assets/media_jpg/pf-tamayo-01.jpg', 'Álbum 03 · Parque Rufino Tamayo Exterior', 'Nikon Z · 85mm f/1.8 S · Golden Hour San Pedro')">
-            <img src="assets/media_jpg/pf-tamayo-01.jpg" alt="Parque Rufino Tamayo">
+          <!-- REEL 2: DEPORTIVO ESTUDIO · HUMO & BALÓN -->
+          <div class="reel-card" data-index="1" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png', 'Deportivo Estudio · Humo &amp; Balón', 'Captoora Sports · Estudio Dark Luxury · Entrega Final')">
+            <img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png" alt="Deportivo Estudio Humo y Balón Captoora">
             <div class="reel-overlay">
-              <span class="reel-tag">SIGNATURE // GOLDEN HOUR</span>
-              <div class="reel-name">Parque Rufino Tamayo · Legado</div>
-              <span class="reel-meta">San Pedro Garza García · Luz Natural</span>
+              <span class="reel-tag">DEPORTIVO // ESTUDIO DARK</span>
+              <div class="reel-name">Atleta en Estudio · Humo &amp; Balón</div>
+              <span class="reel-meta">Portafolio Deportivo Oficial</span>
             </div>
           </div>
 
-          <!-- REEL 3: PRINCIS 33 -->
-          <div class="reel-card" data-index="2" onclick="openLightbox('assets/media_jpg/pf-princis-01.jpg', 'Álbum 06 · Princis 33 Editorial en Estudio', 'Captoora Studio · 85mm f/1.8 S · Contraluz Cálido')">
-            <img src="assets/media_jpg/pf-princis-01.jpg" alt="Princis 33 Editorial">
+          <!-- REEL 3: EDITORIAL DARK LUXURY -->
+          <div class="reel-card" data-index="2" onclick="openLightbox('https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400', 'Editorial Dark Luxury · Retrato de Marca', 'Portafolio Autorizado · Retoque Final · Pixieset / Google Drive')">
+            <img src="https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400" alt="Editorial Dark Luxury Captoora Studio">
             <div class="reel-overlay">
-              <span class="reel-tag">SIGNATURE // LUZ DE AUTOR</span>
-              <div class="reel-name">Princis 33 · Contraluz de Estudio</div>
-              <span class="reel-meta">Textura Natural Sin Filtros Plásticos</span>
+              <span class="reel-tag">EDITORIAL // DARK LUXURY</span>
+              <div class="reel-name">Editorial · Retrato de Marca</div>
+              <span class="reel-meta">Captoora Studio · Entrega Oficial</span>
             </div>
           </div>
 
-          <!-- REEL 4: BARBIE LULU -->
-          <div class="reel-card" data-index="3" onclick="openLightbox('assets/media_jpg/pf-barbie-01.jpg', 'Álbum 07 · Barbie Lulú Set Escenográfico Físico', 'Captoora Studio · 50mm f/1.8 S · Escenografía Real')">
-            <img src="assets/media_jpg/pf-barbie-01.jpg" alt="Barbie Lulú Set Físico">
+          <!-- REEL 4: FARMASI ESTUDIO · CICLORAMA BLANCO -->
+          <div class="reel-card" data-index="3" onclick="openLightbox('https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400', 'Farmasi Studio · Ciclorama Blanco &amp; Nutriplus', 'Portafolio Autorizado · Galería Oficial en Pixieset')">
+            <img src="https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400" alt="Farmasi Studio Ciclorama Blanco Captoora">
             <div class="reel-overlay">
-              <span class="reel-tag">CAPTOORA POP! // SET FÍSICO</span>
-              <div class="reel-name">Barbie Lulú · Set Editorial Real</div>
-              <span class="reel-meta">Colinas de San Jerónimo · Monterrey</span>
+              <span class="reel-tag">FARMASI // CICLORAMA BLANCO</span>
+              <div class="reel-name">Farmasi Studio · Nutriplus</div>
+              <span class="reel-meta">Entrega Aprobada · Pixieset</span>
             </div>
           </div>
 
-          <!-- REEL 5: CHIPINQUE -->
-          <div class="reel-card" data-index="4" onclick="openLightbox('assets/media_jpg/pf-chipinque-01.jpg', 'Álbum 11 · Sierra de Chipinque Bosque & Familia', 'Nikon Z · 85mm f/1.8 S · Luz de Bosque')">
-            <img src="assets/media_jpg/pf-chipinque-01.jpg" alt="Sierra de Chipinque">
+          <!-- REEL 5: DEPORTIVO ESTUDIO · AGUA & POTENCIA -->
+          <div class="reel-card" data-index="4" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png', 'Deportivo Estudio · Agua &amp; Potencia', 'Captoora Sports · Alta Velocidad · Entrega Final')">
+            <img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png" alt="Deportivo Estudio Agua y Potencia Captoora">
             <div class="reel-overlay">
-              <span class="reel-tag">EXTERIORES // SIERRA MADRE</span>
-              <div class="reel-name">Senderos de Chipinque</div>
-              <span class="reel-meta">Luz Natural de Montaña · Monterrey</span>
+              <span class="reel-tag">DEPORTIVO // ALTA VELOCIDAD</span>
+              <div class="reel-name">Agua &amp; Potencia en Set</div>
+              <span class="reel-meta">Portafolio Deportivo Oficial</span>
             </div>
           </div>
 
-          <!-- REEL 6: CALISTENIA BIOMETRICS REAL -->
-          <div class="reel-card" data-index="5" onclick="openLightbox('assets/media_jpg/pf-0912.jpg', 'Álbum 12 · Potencia en L-Sit Calistenia Real', 'Nikon Z · 70-200mm f/2.8 S · 1/2000s Sol Directo')">
-            <img src="assets/media_jpg/pf-0912.jpg" alt="Calistenia Real Biometrics">
+          <!-- REEL 6: GALA EQUIPO · COBRE & VINO -->
+          <div class="reel-card" data-index="5" onclick="openLightbox('https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400', 'Gala Equipo · Vestidos Cobre &amp; Vino', 'Portafolio Autorizado · Retoque Final · Pixieset / Google Drive')">
+            <img src="https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400" alt="Gala Equipo Cobre y Vino Captoora Studio">
             <div class="reel-overlay">
-              <span class="reel-tag">BIOMETRICS // POTENCIA REAL</span>
-              <div class="reel-name">Calistenia &amp; Fuerza · 1/2000s</div>
-              <span class="reel-meta">Cobertura Deportiva Óptica · Monterrey</span>
+              <span class="reel-tag">GALA // PRODUCCIÓN GRUPAL</span>
+              <div class="reel-name">Gala Equipo · Cobre &amp; Vino</div>
+              <span class="reel-meta">Captoora Studio · Entrega Oficial</span>
             </div>
           </div>
 
@@ -2983,39 +2971,39 @@
           <div class="parallax-row" id="index-parallax-row">
 
             <!-- FRAME 1 -->
-            <div class="parallax-frame tall offset-high" onclick="openLightbox('assets/media_jpg/IG_CPT_0550_4x5.jpg', 'Álbum 13 · Retrato Ejecutivo en Estudio Real (CPT_0550)', 'Nikon Z · 85mm f/1.8 S · Telón Físico Real')">
-              <img src="assets/media_jpg/IG_CPT_0550_4x5.jpg" alt="CPT_0550 Estudio Real" class="inner-img">
-              <div class="parallax-badge">01 // ESTUDIO REAL</div>
+            <div class="parallax-frame tall offset-high" onclick="openLightbox('https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400', 'Gala Editorial · Vestido Vino', 'Portafolio Autorizado · Entrega Oficial Pixieset / Drive')">
+              <img src="https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400" alt="Gala Editorial Vestido Vino" class="inner-img">
+              <div class="parallax-badge">01 // GALA EDITORIAL</div>
             </div>
 
             <!-- FRAME 2 -->
-            <div class="parallax-frame wide offset-low" onclick="openLightbox('assets/media_jpg/pf-tamayo-01.jpg', 'Álbum 03 · Parque Rufino Tamayo Exterior', 'San Pedro Garza García · Golden Hour')">
-              <img src="assets/media_jpg/pf-tamayo-01.jpg" alt="Rufino Tamayo" class="inner-img">
-              <div class="parallax-badge">02 // RUFINO TAMAYO</div>
+            <div class="parallax-frame wide offset-low" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png', 'Deportivo Estudio · Humo &amp; Balón', 'Captoora Sports · Estudio Dark Luxury')">
+              <img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png" alt="Deportivo Estudio Humo y Balón" class="inner-img">
+              <div class="parallax-badge">02 // DEPORTIVO ESTUDIO</div>
             </div>
 
             <!-- FRAME 3 -->
-            <div class="parallax-frame square offset-mid" onclick="openLightbox('assets/media_jpg/pf-chipinque-01.jpg', 'Álbum 11 · Sierra de Chipinque Senderos Naturales', 'Nikon Z · 85mm f/1.8 S · Bosque')">
-              <img src="assets/media_jpg/pf-chipinque-01.jpg" alt="Chipinque" class="inner-img">
-              <div class="parallax-badge">03 // CHIPINQUE EXTERIORES</div>
+            <div class="parallax-frame square offset-mid" onclick="openLightbox('https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400', 'Farmasi Studio · Ciclorama Blanco', 'Portafolio Autorizado · Galería Oficial Pixieset')">
+              <img src="https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400" alt="Farmasi Ciclorama Blanco" class="inner-img">
+              <div class="parallax-badge">03 // FARMASI STUDIO</div>
             </div>
 
             <!-- FRAME 4 -->
-            <div class="parallax-frame tall offset-low" onclick="openLightbox('assets/media_jpg/pf-princis-01.jpg', 'Álbum 06 · Princis 33 Contraluz de Estudio', 'Captoora Studio · 85mm f/1.8 S')">
-              <img src="assets/media_jpg/pf-princis-01.jpg" alt="Princis 33" class="inner-img">
-              <div class="parallax-badge">04 // LUZ DE AUTOR</div>
+            <div class="parallax-frame tall offset-low" onclick="openLightbox('https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400', 'Editorial Dark Luxury · Retrato de Marca', 'Portafolio Autorizado · Entrega Oficial')">
+              <img src="https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400" alt="Editorial Dark Luxury" class="inner-img">
+              <div class="parallax-badge">04 // EDITORIAL DARK</div>
             </div>
 
             <!-- FRAME 5 -->
-            <div class="parallax-frame wide offset-high" onclick="openLightbox('assets/media_jpg/FARMASI_CPT_0845_GRUPAL_4x5.jpg', 'Álbum 13 · Equipo Completo en Captoora Studio (CPT_0845)', 'Captoora Studio · 24-70mm f/2.8 S')">
-              <img src="assets/media_jpg/FARMASI_CPT_0845_GRUPAL_4x5.jpg" alt="Equipo Completo CPT_0845" class="inner-img">
-              <div class="parallax-badge">05 // PRODUCCIÓN CORP</div>
+            <div class="parallax-frame wide offset-high" onclick="openLightbox('https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400', 'Gala Equipo · Vestidos Cobre &amp; Vino', 'Portafolio Autorizado · Retoque Final')">
+              <img src="https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400" alt="Gala Equipo Cobre y Vino" class="inner-img">
+              <div class="parallax-badge">05 // GALA EQUIPO</div>
             </div>
 
             <!-- FRAME 6 -->
-            <div class="parallax-frame square offset-mid" onclick="openLightbox('assets/media_jpg/pf-0912.jpg', 'Álbum 12 · Potencia en L-Sit Calistenia Real', 'Cobertura Deportiva 1/2000s')">
-              <img src="assets/media_jpg/pf-0912.jpg" alt="Calistenia Real" class="inner-img">
-              <div class="parallax-badge">06 // BIOMETRICS REAL</div>
+            <div class="parallax-frame square offset-mid" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png', 'Deportivo Estudio · Agua &amp; Potencia', 'Captoora Sports · Alta Velocidad')">
+              <img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png" alt="Deportivo Agua y Potencia" class="inner-img">
+              <div class="parallax-badge">06 // ALTA VELOCIDAD</div>
             </div>
 
           </div>
@@ -3030,174 +3018,91 @@
            ==================================================================== -->
       <div class="grid-view-container" id="grid-view-box">
         
-        <!-- FILTROS POR CATEGORÍA PRINCIPAL (13 ÁLBUMES) -->
+        <!-- FILTROS POR PORTAFOLIO ENTREGADO AUTORIZADO -->
         <div class="collection-filter">
-          <button class="cat-pill active" onclick="filterCategory('all', this)">Todos los Álbumes (13)</button>
-          <button class="cat-pill" onclick="filterCategory('estudio', this)">Estudio &amp; Ciclorama</button>
-          <button class="cat-pill" onclick="filterCategory('editorial', this)">Editorial &amp; Branding</button>
-          <button class="cat-pill" onclick="filterCategory('familia', this)">Familia &amp; Niños</button>
-          <button class="cat-pill" onclick="filterCategory('exteriores', this)">Exteriores &amp; Bosque</button>
-          <button class="cat-pill" onclick="filterCategory('eventos', this)">Eventos &amp; Celebraciones</button>
+          <button class="cat-pill active" onclick="filterCategory('all', this)">Todas (12)</button>
+          <button class="cat-pill" onclick="filterCategory('gala', this)">Gala &amp; Editorial</button>
+          <button class="cat-pill" onclick="filterCategory('farmasi', this)">Farmasi Studio</button>
+          <button class="cat-pill" onclick="filterCategory('deportivo', this)">Deportivo</button>
+          <button class="cat-pill" onclick="filterCategory('navidad', this)">Navidad</button>
+          <a href="https://captoorastudio.pixieset.com/farmasistudiogalaandfit/" target="_blank" rel="noopener" class="cat-pill" style="border-color: var(--lime); color: var(--lime); text-decoration: none;">Abrir Galerías Pixieset ↗</a>
         </div>
 
         <div class="portfolio-grid" id="main-portfolio-grid">
-          <!-- ÁLBUM 01: SESIÓN 2025 PERSONAL BRANDING -->
-          <div class="photo-card" data-cat="editorial" onclick="openLightbox('assets/media_jpg/pf-poncho25-01.jpg', 'Álbum 01 · 1- sesión 2025 (111 Fotos en Drive)', 'Captoora Studio · Nikon Z · 50mm f/1.8 S · Ciclorama Real')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-poncho25-01.jpg" alt="Álbum 01 Sesión 2025" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 01 // ESTUDIO &amp; BRANDING</span>
-              <span class="photo-telemetry">111 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">1- Sesión 2025 · Personal Branding</div>
+          <div class="photo-card" data-cat="gala" onclick="openLightbox('https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400', 'Gala Editorial · Vestido Vino', 'Entrega Oficial Retocada · Pixieset / Google Drive')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400" alt="Gala Editorial Vestido Vino" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">GALA &amp; EDITORIAL</span><span class="photo-telemetry">ENTREGA OFICIAL</span></div>
+            <div class="photo-name">Gala Editorial · Vestido Vino</div>
           </div>
 
-          <!-- ÁLBUM 02: PELONI 9 AÑOS GALA -->
-          <div class="photo-card" data-cat="familia" onclick="openLightbox('assets/media_jpg/pf-peloni-01.jpg', 'Álbum 02 · 2- peloni 9 años (364 Fotos en Drive)', 'Monterrey, N.L. · Nikon Z 24-70mm f/2.8 S · Retrato Cándido')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-peloni-01.jpg" alt="Álbum 02 Peloni 9 Años" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 02 // FAMILIA &amp; NIÑOS</span>
-              <span class="photo-telemetry">364 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">2- Peloni 9 Años · Cobertura Documental</div>
+          <div class="photo-card" data-cat="gala" onclick="openLightbox('https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400', 'Editorial Dark Luxury · Retrato de Marca', 'Entrega Oficial Retocada · Pixieset / Google Drive')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400" alt="Editorial Dark Luxury" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">GALA &amp; EDITORIAL</span><span class="photo-telemetry">ENTREGA OFICIAL</span></div>
+            <div class="photo-name">Editorial Dark Luxury · Periódico</div>
           </div>
 
-          <!-- ÁLBUM 03: PARQUE RUFINO TAMAYO -->
-          <div class="photo-card" data-cat="exteriores" onclick="openLightbox('assets/media_jpg/pf-tamayo-01.jpg', 'Álbum 03 · 3- Rufino Tamayo (103 Fotos en Drive)', 'San Pedro Garza García, N.L. · Golden Hour · Cerro de la Silla')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-tamayo-01.jpg" alt="Álbum 03 Parque Rufino Tamayo" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 03 // EXTERIORES &amp; PARQUE</span>
-              <span class="photo-telemetry">103 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">3- Parque Rufino Tamayo · Exterior</div>
+          <div class="photo-card" data-cat="gala" onclick="openLightbox('https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400', 'Gala Equipo · Vestidos Cobre &amp; Vino', 'Entrega Oficial Retocada · Pixieset / Google Drive')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400" alt="Gala Equipo Cobre y Vino" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">GALA &amp; EDITORIAL</span><span class="photo-telemetry">ENTREGA OFICIAL</span></div>
+            <div class="photo-name">Gala Equipo · Cobre &amp; Vino</div>
           </div>
 
-          <!-- ÁLBUM 04: MAMÁ 65 CELEBRACIÓN -->
-          <div class="photo-card" data-cat="eventos" onclick="openLightbox('assets/media_jpg/pf-mama65-01.jpg', 'Álbum 04 · 4- Mamá 65 (228 Fotos en Drive)', 'Monterrey, N.L. · Cobertura Documental &amp; Retrato Familiar')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-mama65-01.jpg" alt="Álbum 04 Mamá 65" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 04 // EVENTOS &amp; FAMILIA</span>
-              <span class="photo-telemetry">228 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">4- Mamá 65 · Celebración Familiar</div>
+          <div class="photo-card" data-cat="farmasi" onclick="openLightbox('https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400', 'Farmasi Studio · Ciclorama Blanco &amp; Nutriplus', 'Galería Autorizada Pixieset')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400" alt="Farmasi Studio Ciclorama Blanco" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">FARMASI STUDIO</span><span class="photo-telemetry">PIXIESET OFICIAL</span></div>
+            <div class="photo-name">Farmasi · Ciclorama Blanco</div>
           </div>
 
-          <!-- ÁLBUM 05: PELONI 7 INFANTIL (FOTO REAL CORREGIDA DSC_3736) -->
-          <div class="photo-card" data-cat="familia" onclick="openLightbox('assets/media_jpg/pf-peloni7-01.jpg', 'Álbum 05 · 5- peloni 7 (27 Fotos en Drive · DSC_3736..3843)', 'Monterrey, N.L. · Retrato Infantil Espontáneo Real')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-peloni7-01.jpg" alt="Álbum 05 Peloni 7 Real" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 05 // FAMILIA &amp; NIÑOS</span>
-              <span class="photo-telemetry">27 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">5- Peloni 7 · Retrato Infantil</div>
+          <div class="photo-card" data-cat="farmasi" onclick="openLightbox('https://drive.google.com/thumbnail?id=1XcfsbuEElRGdfXjMtEbIoi3O03NAXyF2&sz=w1400', 'Farmasi Editorial · Fondo Nube Cálida', 'Galería Autorizada Pixieset')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1XcfsbuEElRGdfXjMtEbIoi3O03NAXyF2&sz=w1400" alt="Farmasi Editorial Fondo Nube Cálida" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">FARMASI STUDIO</span><span class="photo-telemetry">PIXIESET OFICIAL</span></div>
+            <div class="photo-name">Farmasi · Fondo Nube Cálida</div>
           </div>
 
-          <!-- ÁLBUM 06: PRINCIS 33 ESTUDIO -->
-          <div class="photo-card" data-cat="estudio" onclick="openLightbox('assets/media_jpg/pf-princis-01.jpg', 'Álbum 06 · 6- Princis 33 (55 Fotos en Drive · DSC_3587..3734)', 'Captoora Studio · San Jerónimo · Contraluz Cálido')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-princis-01.jpg" alt="Álbum 06 Princis 33" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 06 // ESTUDIO &amp; EDITORIAL</span>
-              <span class="photo-telemetry">55 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">6- Princis 33 · Estudio Editorial</div>
+          <div class="photo-card" data-cat="farmasi" onclick="openLightbox('https://drive.google.com/thumbnail?id=1bErvjv9MMFcvAny2sVTrRLrxPYZTLiq6&sz=w1400', 'Beauty Comercial · Close-Up Studio', 'Galería Autorizada Pixieset')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1bErvjv9MMFcvAny2sVTrRLrxPYZTLiq6&sz=w1400" alt="Beauty Comercial Close-Up" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">FARMASI STUDIO</span><span class="photo-telemetry">PIXIESET OFICIAL</span></div>
+            <div class="photo-name">Beauty Comercial · Close-Up</div>
           </div>
 
-          <!-- ÁLBUM 07: BARBIE LULÚ EDITORIAL -->
-          <div class="photo-card" data-cat="estudio" onclick="openLightbox('assets/media_jpg/pf-barbie-01.jpg', 'Álbum 07 · 7- Barbie Lulú (41 Fotos en Drive)', 'Captoora Studio · San Jerónimo · Set Físico &amp; Instax Real')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-barbie-01.jpg" alt="Álbum 07 Barbie Lulú" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 07 // ESTUDIO TEMÁTICO</span>
-              <span class="photo-telemetry">41 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">7- Barbie Lulú · Set Físico Editorial</div>
+          <div class="photo-card" data-cat="farmasi" onclick="openLightbox('https://drive.google.com/thumbnail?id=1P-RkRhuDh1Gxmc3c4AMdAhVTKIAAvZ6g&sz=w1400', 'Farmasi Grupal · Equipo en Estudio', 'Galería Autorizada Pixieset')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=1P-RkRhuDh1Gxmc3c4AMdAhVTKIAAvZ6g&sz=w1400" alt="Farmasi Grupal Equipo en Estudio" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">FARMASI STUDIO</span><span class="photo-telemetry">PIXIESET OFICIAL</span></div>
+            <div class="photo-name">Farmasi · Equipo en Estudio</div>
           </div>
 
-          <!-- ÁLBUM 08: PELONI RETRATO CLÁSICO (FOTO REAL CORREGIDA IMG_2670) -->
-          <div class="photo-card" data-cat="familia" onclick="openLightbox('assets/media_jpg/pf-peloni8-01.jpg', 'Álbum 08 · 8- Peloni (34 Fotos en Drive · IMG_2670..2687)', 'Monterrey, N.L. · Óptica de Retrato · Piel Real')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-peloni8-01.jpg" alt="Álbum 08 Peloni Retrato Clásico Real" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 08 // FAMILIA &amp; NIÑOS</span>
-              <span class="photo-telemetry">34 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">8- Peloni · Retrato Infantil Clásico</div>
+          <div class="photo-card" data-cat="deportivo" onclick="openLightbox('https://drive.google.com/thumbnail?id=166e9Ya1_C6nNQFwkHsP2eVntU-YZpnIo&sz=w1400', 'Deportivo Estudio · Parado de Manos Nutriplus', 'Galería Autorizada Pixieset')">
+            <div class="photo-img-box"><img src="https://drive.google.com/thumbnail?id=166e9Ya1_C6nNQFwkHsP2eVntU-YZpnIo&sz=w1400" alt="Deportivo Estudio Parado de Manos" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">DEPORTIVO</span><span class="photo-telemetry">ESTUDIO FITNESS</span></div>
+            <div class="photo-name">Deportivo · Parado de Manos</div>
           </div>
 
-          <!-- ÁLBUM 09: MAMÁ 64 CONMEMORATIVO (FOTO REAL CORREGIDA IMG_8533) -->
-          <div class="photo-card" data-cat="eventos" onclick="openLightbox('assets/media_jpg/pf-mama64-01.jpg', 'Álbum 09 · 9- Mamá 64 (217 Fotos en Drive · IMG_8533..8693)', 'Monterrey, N.L. · Iluminación Cálida · Gala Familiar')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-mama64-01.jpg" alt="Álbum 09 Mamá 64 Real" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 09 // EVENTOS &amp; CELEBRACIONES</span>
-              <span class="photo-telemetry">217 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">9- Mamá 64 · Gala Conmemorativa</div>
+          <div class="photo-card" data-cat="deportivo" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png', 'Deportivo Estudio Dark · Casco &amp; Humo', 'Portafolio Deportivo Oficial Captoora')">
+            <div class="photo-img-box"><img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png" alt="Deportivo Estudio Casco y Humo" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">DEPORTIVO</span><span class="photo-telemetry">ESTUDIO DARK</span></div>
+            <div class="photo-name">Deportivo · Casco &amp; Humo</div>
           </div>
 
-          <!-- ÁLBUM 10: ABUELA LEGADO FAMILIAR -->
-          <div class="photo-card" data-cat="familia" onclick="openLightbox('assets/media_jpg/pf-abuela-01.jpg', 'Álbum 10 · 10- abuela (179 Fotos en Drive · IMG_0001..0090)', 'Monterrey, N.L. · Retrato Emotivo · Luz Natural')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-abuela-01.jpg" alt="Álbum 10 Abuela" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 10 // LEGADO FAMILIAR</span>
-              <span class="photo-telemetry">179 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">10- Abuela · Legado &amp; Familia</div>
+          <div class="photo-card" data-cat="deportivo" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png', 'Deportivo Estudio Dark · Agua &amp; Potencia', 'Portafolio Deportivo Oficial Captoora')">
+            <div class="photo-img-box"><img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png" alt="Deportivo Estudio Agua y Potencia" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">DEPORTIVO</span><span class="photo-telemetry">ALTA VELOCIDAD</span></div>
+            <div class="photo-name">Deportivo · Agua &amp; Potencia</div>
           </div>
 
-          <!-- ÁLBUM 11: SIERRA DE CHIPINQUE -->
-          <div class="photo-card" data-cat="exteriores" onclick="openLightbox('assets/media_jpg/pf-chipinque-01.jpg', 'Álbum 11 · 11- Chipinque (94 Fotos en Drive)', 'Parque Ecológico Chipinque · Luz de Bosque')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-chipinque-01.jpg" alt="Álbum 11 Sierra de Chipinque" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 11 // EXTERIORES &amp; BOSQUE</span>
-              <span class="photo-telemetry">94 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">11- Sierra de Chipinque · Bosque &amp; Familia</div>
+          <div class="photo-card" data-cat="deportivo" onclick="openLightbox('assets/signature_moments/Screen Shot 2026-11-12 at 7.46.38.png', 'Deportivo Estudio Dark · Retrato Completo #11', 'Portafolio Deportivo Oficial Captoora')">
+            <div class="photo-img-box"><img src="assets/signature_moments/Screen Shot 2026-11-12 at 7.46.38.png" alt="Deportivo Estudio Retrato Completo" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">DEPORTIVO</span><span class="photo-telemetry">ESTUDIO DARK</span></div>
+            <div class="photo-name">Deportivo · Retrato Completo #11</div>
           </div>
 
-          <!-- ÁLBUM 12: FARMASI EVENT 13 09 2026 PHOTOSHOOT (CALISTENIA & FITNESS REAL) -->
-          <div class="photo-card" data-cat="eventos" onclick="openLightbox('assets/media_jpg/pf-0912.jpg', 'Álbum 12 · Farmasi Event 13·09·2026 Photoshoot (317 Fotos en Drive)', 'Monterrey, N.L. · Calistenia &amp; Comunidad Nutriplus · 1/2000s')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/pf-0912.jpg" alt="Álbum 12 Farmasi Event 13 09 2026" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 12 // BIOMETRICS &amp; DEPORTE</span>
-              <span class="photo-telemetry">317 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">12- Farmasi Event 13·09·2026 · Fitness Real</div>
-          </div>
-
-          <!-- ÁLBUM 13: FARMASI SESSION 10 10 2026 (ESTUDIO SAN JERÓNIMO TELÓN REAL) -->
-          <div class="photo-card" data-cat="estudio" onclick="openLightbox('assets/media_jpg/IG_CPT_0550_4x5.jpg', 'Álbum 13 · Farmasi Session 10·10·2026 (205 Fotos en Drive · Telón Físico Real)', 'Captoora Studio · San Jerónimo · Óptica Nikon Z Sin Fondo IA')">
-            <div class="photo-img-box">
-              <img src="assets/media_jpg/IG_CPT_0550_4x5.jpg" alt="Álbum 13 Farmasi Session 10 10 2026 Telón Real" loading="lazy">
-            </div>
-            <div class="photo-meta">
-              <span class="photo-tag">ÁLBUM 13 // ESTUDIO &amp; CORP</span>
-              <span class="photo-telemetry">205 FOTOS EN DRIVE</span>
-            </div>
-            <div class="photo-name">13- Farmasi Session 10·10·2026 · Estudio Real</div>
+          <div class="photo-card" data-cat="navidad" onclick="openLightbox('assets/navidad-2026/set-dorado-blanco.jpg', 'Set Navideño Real · Dorado &amp; Blanco', 'Captoora Studio · Temporada 2026')">
+            <div class="photo-img-box"><img src="assets/navidad-2026/set-dorado-blanco.jpg" alt="Set Navideño Real Dorado y Blanco" loading="lazy"></div>
+            <div class="photo-meta"><span class="photo-tag">NAVIDAD</span><span class="photo-telemetry">SET REAL 2026</span></div>
+            <div class="photo-name">Set Navideño · Dorado &amp; Blanco</div>
           </div>
         </div>
       </div>
+
 
       <!-- ====================================================================
            TESTIMONIOS REALES (HOJAS DE REVELADO FOTOGRÁFICO)
@@ -3698,7 +3603,7 @@
         <div class="pkg-glass-card" style="border-color: rgba(245, 158, 11, 0.5); box-shadow: 0 0 30px rgba(245, 158, 11, 0.14);">
           <div class="pkg-pill-badge" style="background: var(--amber); color: #000; font-weight: 800;">División Exclusiva</div>
           <div class="pkg-card-content" style="position: relative; z-index: 2;">
-            <img src="assets/media_jpg/FARMASI_CPT_0728_LULU_ESTUDIO_PRO.jpg" alt="Retrato editorial Captoora — Influencers Agency" style="width: 100%; height: 150px; object-fit: cover; object-position: top center; border-radius: 12px; margin-bottom: 14px; display: block;">
+            <img src="https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1000" alt="Retrato editorial Captoora — Influencers Agency" style="width: 100%; height: 150px; object-fit: cover; object-position: top center; border-radius: 12px; margin-bottom: 14px; display: block;">
             <div class="pkg-title" style="color: var(--amber);">Influencers Agency</div>
             <div style="font-family: var(--font-mono); font-size: 0.85rem; color: #fde68a; margin-bottom: 12px; line-height: 1.45;">
               Contratos · Configuración · Gestión de Proyectos
@@ -3784,78 +3689,18 @@
        VORTEX 3D SWIRL (REELFOLIO INSPIRATION)
        ========================================================================== */
     const vortexData = [
-      {
-        src: 'assets/media_jpg/pf-poncho25-01.jpg',
-        title: '1- Sesión 2025 · Personal Branding',
-        badge: 'ÁLBUM 01 // ESTUDIO',
-        cat: 'editorial'
-      },
-      {
-        src: 'assets/media_jpg/pf-peloni-01.jpg',
-        title: '2- Peloni 9 Años · Gala',
-        badge: 'ÁLBUM 02 // DOCUMENTAL',
-        cat: 'familia'
-      },
-      {
-        src: 'assets/media_jpg/pf-tamayo-01.jpg',
-        title: '3- Parque Rufino Tamayo',
-        badge: 'ÁLBUM 03 // GOLDEN HOUR',
-        cat: 'exteriores'
-      },
-      {
-        src: 'assets/media_jpg/pf-mama65-01.jpg',
-        title: '4- Mamá 65 · Celebración',
-        badge: 'ÁLBUM 04 // LEGADO',
-        cat: 'eventos'
-      },
-      {
-        src: 'assets/media_jpg/pf-peloni7-01.jpg',
-        title: '5- Peloni 7 · Retrato Infantil',
-        badge: 'ÁLBUM 05 // FAMILIA',
-        cat: 'familia'
-      },
-      {
-        src: 'assets/media_jpg/pf-princis-01.jpg',
-        title: '6- Princis 33 · Contraluz Real',
-        badge: 'ÁLBUM 06 // ESTUDIO',
-        cat: 'estudio'
-      },
-      {
-        src: 'assets/media_jpg/pf-barbie-01.jpg',
-        title: '7- Barbie Lulú · Set Físico',
-        badge: 'ÁLBUM 07 // POP!',
-        cat: 'estudio'
-      },
-      {
-        src: 'assets/media_jpg/pf-peloni8-01.jpg',
-        title: '8- Peloni · Retrato Clásico',
-        badge: 'ÁLBUM 08 // FAMILIA',
-        cat: 'familia'
-      },
-      {
-        src: 'assets/media_jpg/pf-mama64-01.jpg',
-        title: '9- Mamá 64 · Gala Familiar',
-        badge: 'ÁLBUM 09 // EVENTOS',
-        cat: 'eventos'
-      },
-      {
-        src: 'assets/media_jpg/pf-abuela-01.jpg',
-        title: '10- Abuela · Homenaje',
-        badge: 'ÁLBUM 10 // LEGADO',
-        cat: 'familia'
-      },
-      {
-        src: 'assets/media_jpg/pf-chipinque-01.jpg',
-        title: '11- Sierra de Chipinque',
-        badge: 'ÁLBUM 11 // BOSQUE',
-        cat: 'exteriores'
-      },
-      {
-        src: 'assets/media_jpg/IG_CPT_0550_4x5.jpg',
-        title: '13- Farmasi Session · Estudio Real',
-        badge: 'ÁLBUM 13 // CORP',
-        cat: 'estudio'
-      }
+      { src: 'https://drive.google.com/thumbnail?id=15gHN2WJFUewLo2Rdrb6ecE0JL9JeAwgs&sz=w1400', title: 'Gala Editorial · Vestido Vino', badge: 'GALA // ENTREGA', cat: 'gala' },
+      { src: 'https://drive.google.com/thumbnail?id=1PBo1NagxD1AjUnihCVkgugwr8u76L47D&sz=w1400', title: 'Editorial Dark Luxury', badge: 'EDITORIAL // DARK', cat: 'gala' },
+      { src: 'https://drive.google.com/thumbnail?id=1YEBN_0ktihRb3MYl1ZZfYQ9vPjNyDEwY&sz=w1400', title: 'Farmasi · Ciclorama Blanco', badge: 'FARMASI // ESTUDIO', cat: 'farmasi' },
+      { src: 'https://drive.google.com/thumbnail?id=1XcfsbuEElRGdfXjMtEbIoi3O03NAXyF2&sz=w1400', title: 'Farmasi · Fondo Nube Cálida', badge: 'FARMASI // EDITORIAL', cat: 'farmasi' },
+      { src: 'https://drive.google.com/thumbnail?id=166e9Ya1_C6nNQFwkHsP2eVntU-YZpnIo&sz=w1400', title: 'Deportivo · Parado de Manos', badge: 'DEPORTIVO // STUDIO', cat: 'deportivo' },
+      { src: 'https://drive.google.com/thumbnail?id=1bErvjv9MMFcvAny2sVTrRLrxPYZTLiq6&sz=w1400', title: 'Beauty Comercial · Close-Up', badge: 'BEAUTY // PIXIESET', cat: 'farmasi' },
+      { src: 'https://drive.google.com/thumbnail?id=1P-RkRhuDh1Gxmc3c4AMdAhVTKIAAvZ6g&sz=w1400', title: 'Farmasi · Equipo en Estudio', badge: 'FARMASI // GRUPAL', cat: 'farmasi' },
+      { src: 'https://drive.google.com/thumbnail?id=1BXw4zv5ZLef37ZC93P9l_-L2RMpD1COT&sz=w1400', title: 'Gala Equipo · Cobre & Vino', badge: 'GALA // EQUIPO', cat: 'gala' },
+      { src: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png', title: 'Deportivo · Casco & Humo', badge: 'SPORTS // DARK', cat: 'deportivo' },
+      { src: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png', title: 'Deportivo · Agua & Potencia', badge: 'SPORTS // ACCIÓN', cat: 'deportivo' },
+      { src: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.46.38.png', title: 'Deportivo · Retrato Completo #11', badge: 'SPORTS // FULL', cat: 'deportivo' },
+      { src: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.42.28.png', title: 'Deportivo · Perfil Casco Rojo', badge: 'SPORTS // PERFIL', cat: 'deportivo' }
     ];
 
     let currentRotationY = 0;
@@ -4175,170 +4020,6 @@
       if (e.target.id === 'lightbox-modal' || e.target.classList.contains('lightbox-close-btn')) {
         document.getElementById('lightbox-modal').classList.remove('active');
       }
-    }
-
-    // =========================================================================
-    // 1. ANTIGRAVITY 2.0 GLOBAL INTERACTIVE PARTICLE RING FIELD (FULL PAGE)
-    // =========================================================================
-    function initAntigravityGlobalParticleField() {
-      const canvas = document.getElementById('agy-global-particles-canvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-
-      let width = window.innerWidth;
-      let height = window.innerHeight;
-      let dpr = Math.min(window.devicePixelRatio || 1, 2);
-      let time = 0;
-
-      // Cursor & Ring tracking (smooth inertia like Antigravity 2.0)
-      let targetX = width * 0.52;
-      let targetY = height * 0.45;
-      let ringX = targetX;
-      let ringY = targetY;
-      let pointerActive = false;
-
-      const colors = ['#7189ff', '#3074f9', '#4f8bff', '#8da2ff'];
-      let particles = [];
-
-      function seededRand(seed) {
-        const x = Math.sin(seed * 12.9898 + 78.233) * 43758.5453;
-        return x - Math.floor(x);
-      }
-
-      function buildParticles() {
-        width = window.innerWidth;
-        height = window.innerHeight;
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
-        canvas.width = Math.round(width * dpr);
-        canvas.height = Math.round(height * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-        particles = [];
-        const cols = width < 768 ? 14 : 24;
-        const rows = width < 768 ? 12 : 16;
-        const cellW = width / cols;
-        const cellH = height / rows;
-
-        for (let r = 0; r < rows; r++) {
-          for (let c = 0; c < cols; c++) {
-            const idx = r * cols + c + 1;
-            const jitterX = (seededRand(idx * 3.1) - 0.5) * cellW * 0.82;
-            const jitterY = (seededRand(idx * 7.7) - 0.5) * cellH * 0.82;
-            particles.push({
-              baseX: (c + 0.5) * cellW + jitterX,
-              baseY: (r + 0.5) * cellH + jitterY,
-              size: 0.55 + seededRand(idx * 5.3) * 0.65,
-              seed: seededRand(idx * 19.9),
-              isFourPointStar: seededRand(idx * 11.3) > 0.35,
-              // Solo ~20% visibles en reposo lejos del cursor; el 80% restante solo despierta cuando pasa el cursor
-              ambientVisible: seededRand(idx * 29.7) < 0.20,
-              color: colors[idx % colors.length],
-              scale: 0.15,
-              alpha: 0
-            });
-          }
-        }
-      }
-
-      function drawFourPointStar(ctx, radius) {
-        const inner = radius * 0.18;
-        ctx.beginPath();
-        ctx.moveTo(0, -radius);
-        ctx.quadraticCurveTo(inner, -inner, radius, 0);
-        ctx.quadraticCurveTo(inner, inner, 0, radius);
-        ctx.quadraticCurveTo(-inner, inner, -radius, 0);
-        ctx.quadraticCurveTo(-inner, -inner, 0, -radius);
-        ctx.closePath();
-        ctx.fill();
-      }
-
-      buildParticles();
-      window.addEventListener('resize', buildParticles, { passive: true });
-
-      window.addEventListener('mousemove', (e) => {
-        pointerActive = true;
-        targetX = e.clientX;
-        targetY = e.clientY;
-      }, { passive: true });
-
-      window.addEventListener('touchmove', (e) => {
-        if (e.touches.length > 0) {
-          pointerActive = true;
-          targetX = e.touches[0].clientX;
-          targetY = e.touches[0].clientY;
-        }
-      }, { passive: true });
-
-      function renderGlobalField() {
-        time += 0.016;
-
-        if (!pointerActive) {
-          targetX = width * 0.5 + Math.cos(time * 0.45) * (width * 0.25);
-          targetY = height * 0.48 + Math.sin(time * 0.6) * (height * 0.2);
-        }
-
-        ringX += (targetX - ringX) * 0.065;
-        ringY += (targetY - ringY) * 0.065;
-
-        ctx.clearRect(0, 0, width, height);
-
-        const ringRadius = Math.min(width, height) * (0.22 + Math.sin(time * 1.1) * 0.03 + Math.cos(time * 2.7) * 0.018);
-        const ringBand = Math.min(width, height) * 0.14;
-
-        for (let i = 0; i < particles.length; i++) {
-          const p = particles[i];
-          const waveX = Math.sin(p.baseY * 0.018 + time * 1.3 + p.seed * 6) * 5.5;
-          const waveY = Math.cos(p.baseX * 0.018 + time * 1.05 + p.seed * 6) * 5.5;
-          const curX = p.baseX + waveX;
-          const curY = p.baseY + waveY;
-
-          const dx = curX - ringX;
-          const dy = curY - ringY;
-          const dist = Math.hypot(dx, dy) || 0.001;
-
-          const ringDelta = Math.abs(dist - ringRadius);
-          const ringBoost = Math.max(0, 1 - ringDelta / ringBand);
-          const innerBoost = Math.max(0, 1 - dist / (ringRadius * 1.25));
-          const cursorProximity = Math.max(ringBoost, innerBoost * 0.85);
-          const ambientTwinkle = (Math.sin(time * 1.4 + p.seed * 18) + 1) * 0.5;
-
-          // Lejos del cursor: solo 1 de cada 5 estrellas es tenue y distante; cerca del cursor despierta toda la constelación
-          const baseAlpha = p.ambientVisible ? (0.07 + ambientTwinkle * 0.11) : 0;
-          const targetAlpha = Math.min(0.92, baseAlpha + cursorProximity * cursorProximity * 0.85);
-          p.alpha += (targetAlpha - p.alpha) * 0.16;
-
-          if (p.alpha < 0.015) continue;
-
-          const targetScale = 0.16 + cursorProximity * cursorProximity * 1.15 + (p.ambientVisible ? ambientTwinkle * 0.12 : 0);
-          p.scale += (targetScale - p.scale) * 0.18;
-
-          const push = ringBoost * ringBoost * 16;
-          const drawX = curX + (dx / dist) * push;
-          const drawY = curY + (dy / dist) * push;
-
-          const angle = Math.atan2(dy, dx) * 0.35 + Math.sin(time * 0.7 + p.seed * 8) * 0.35;
-          const starRadius = p.size * (0.68 + p.scale * 1.05);
-
-          ctx.save();
-          ctx.translate(drawX, drawY);
-          ctx.rotate(angle);
-          ctx.fillStyle = p.color;
-          ctx.globalAlpha = p.alpha;
-          if (p.isFourPointStar || cursorProximity > 0.22) {
-            drawFourPointStar(ctx, starRadius * 1.1);
-          } else {
-            ctx.beginPath();
-            ctx.arc(0, 0, starRadius * 0.48, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          ctx.restore();
-        }
-
-        requestAnimationFrame(renderGlobalField);
-      }
-
-      renderGlobalField();
     }
 
     // =========================================================================
@@ -4993,7 +4674,6 @@
 
     // Initialize 3D Vortex, Coverflow, Parallax, and Antigravity Effects on load
     document.addEventListener('DOMContentLoaded', () => {
-      initAntigravityGlobalParticleField();
       initAntigravityInteractiveCards();
       initCaptooraPlanetaryOrbs();
       build3DVortex();
@@ -5013,12 +4693,10 @@
       { cat: 'Submarcas', title: '✦ Influencers Agency (Contratos · Configuración · Gestión)', action: () => window.location.href = 'captoora_influencers_agency.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Corp (Branding Ejecutivo & B2B)', action: () => window.location.href = 'captoora_corp.html' },
       { cat: 'Submarcas', title: '🪐 Captoora Pop (Moda & Generación Z)', action: () => window.location.href = 'captoora_pop.html' },
-      { cat: 'Portafolio', title: '📸 Álbum 01 · 1- Sesión 2025 (Personal Branding)', action: () => scrollToAgySection('inside-camera-stage') },
-      { cat: 'Portafolio', title: '📸 Álbum 03 · Parque Rufino Tamayo', action: () => scrollToAgySection('inside-camera-stage') },
-      { cat: 'Portafolio', title: '📸 Álbum 07 · Barbie Lulú (Set Físico)', action: () => scrollToAgySection('inside-camera-stage') },
-      { cat: 'Portafolio', title: '📸 Álbum 11 · Chipinque Exteriores', action: () => scrollToAgySection('inside-camera-stage') },
-      { cat: 'Portafolio', title: '📸 Álbum 12 · Farmasi Fitness Real (Calistenia)', action: () => scrollToAgySection('inside-camera-stage') },
-      { cat: 'Portafolio', title: '📸 Álbum 13 · Farmasi Sesión Estudio Real', action: () => scrollToAgySection('inside-camera-stage') },
+      { cat: 'Portafolio', title: '✨ Gala & Editorial (Entregas Oficiales)', action: () => scrollToAgySection('inside-camera-stage') },
+      { cat: 'Portafolio', title: '📸 Farmasi Studio (Entregas Aprobadas)', action: () => scrollToAgySection('inside-camera-stage') },
+      { cat: 'Portafolio', title: '🏈 Deportivo & Alta Velocidad', action: () => window.location.href = 'captoora_sports.html' },
+      { cat: 'Portafolio', title: '↗ Galerías Oficiales en Pixieset', action: () => window.open('https://captoorastudio.pixieset.com/farmasistudiogalaandfit/', '_blank', 'noopener') },
       { cat: 'Paquetes', title: '💼 Combo Studio + Clips ($1,600 / 2 hrs)', action: () => scrollToAgySection('pricing-packages-section') },
       { cat: 'Paquetes', title: '💼 Renta de Estudio ($350 / hora Promo)', action: () => scrollToAgySection('pricing-packages-section') },
       { cat: 'Paquetes', title: '📸 Navidad: individual $1,000 / familiar $1,600', action: () => scrollToAgySection('pricing-packages-section') },
