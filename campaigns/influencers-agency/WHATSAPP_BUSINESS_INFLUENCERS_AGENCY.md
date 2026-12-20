@@ -176,3 +176,16 @@ Para atenderte más rápido, responde con el número de tu interés:
   `https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20el%20enlace%20oficial%20del%20canal%20CAPTOORA%20Influencers%20Agency.`
 - **Solicitar Portafolios Pixieset:**
   `https://wa.me/528140050088?text=Hola%20Captoora%2C%20comp%C3%A1rteme%20acceso%20a%20los%20portafolios%20autorizados%20en%20Pixieset%20(Navidad%20Coyote%2C%20LinkedIn%2C%20Farmasi%2C%20Deportivo%20y%20Gala).`
+
+
+---
+
+## Enlaces públicos oficiales verificados (`galeria.captoora.studio` — Pixieset `alfonsogf.88@gmail.com`)
+
+1. **Farmasi Studio · Gala y Fit:** https://galeria.captoora.studio/farmasistudiogalaandfit/
+2. **Farmasi Studio · Janet Hernández:** https://galeria.captoora.studio/farmasistudiojanethernandez/
+3. **Hugo Garcia · LinkedIn:** https://galeria.captoora.studio/hugogarcialinkedin/
+4. **Coyote · Navidad 2026:** https://galeria.captoora.studio/coyotenavidad2026/
+5. **Annie · Especial:** https://galeria.captoora.studio/annieespecial/
+6. **Farmasi · Ciclorama (Annie + Maya):** https://galeria.captoora.studio/farmasicicloramaanniemaya/
+7. **Grupales:** https://galeria.captoora.studio/grupales/

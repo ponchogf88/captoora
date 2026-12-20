@@ -126,3 +126,16 @@ PIECE 5 — Launch Banner (16:9) · Canal de WhatsApp, Web y LinkedIn
 - [ ] **Espacio de encuesta:** la Pieza 4 deja zona limpia para colocar el sticker nativo dentro de Instagram o WhatsApp.
 - [ ] **Custodia de archivos:** cualquier exportación temporal usada para subir a Pomelli se eliminó del disco local tras confirmar la carga.
 - [ ] **Autorización:** aprobación explícita de Chuy registrada antes de conectar redes, publicar o invertir presupuesto.
+
+
+---
+
+## Enlaces públicos oficiales verificados (`galeria.captoora.studio` — Pixieset `alfonsogf.88@gmail.com`)
+
+1. **Farmasi Studio · Gala y Fit:** https://galeria.captoora.studio/farmasistudiogalaandfit/
+2. **Farmasi Studio · Janet Hernández:** https://galeria.captoora.studio/farmasistudiojanethernandez/
+3. **Hugo Garcia · LinkedIn:** https://galeria.captoora.studio/hugogarcialinkedin/
+4. **Coyote · Navidad 2026:** https://galeria.captoora.studio/coyotenavidad2026/
+5. **Annie · Especial:** https://galeria.captoora.studio/annieespecial/
+6. **Farmasi · Ciclorama (Annie + Maya):** https://galeria.captoora.studio/farmasicicloramaanniemaya/
+7. **Grupales:** https://galeria.captoora.studio/grupales/
