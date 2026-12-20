@@ -1122,7 +1122,7 @@
 
           <div class="carousel-nav" id="carousel-nav">
             <button type="button" class="btn-secondary" id="carousel-prev" aria-label="Galería anterior">Anterior</button>
-            <span class="carousel-status" id="carousel-status">1 de 9</span>
+            <span class="carousel-status" id="carousel-status">1 de 13</span>
             <button type="button" class="btn-secondary" id="carousel-next" aria-label="Siguiente galería">Siguiente</button>
           </div>
         </div>
@@ -1134,12 +1134,12 @@
 
           <div class="active-gallery-bar" id="active-gallery-bar">
             <div class="active-gallery-info">
-              <h3 id="active-gallery-title">Farmasi Studio · Gala y Fit</h3>
-              <p id="active-gallery-desc">Galería oficial autorizada en Pixieset</p>
+              <h3 id="active-gallery-title">Joan · Captoora BioGen</h3>
+              <p id="active-gallery-desc">Nueva temporada — Álbum oficial BioGen (155 fotos)</p>
             </div>
             <div class="active-gallery-actions">
               <button type="button" class="btn-secondary" id="active-gallery-zoom">Ampliar portada</button>
-              <a href="https://galeria.captoora.studio/farmasistudiogalaandfit/" target="_blank" rel="noopener" class="btn-primary" id="active-gallery-link">Abrir colección</a>
+              <a href="captoora_biometrics.html" class="btn-primary" id="active-gallery-link">Abrir BioGen</a>
             </div>
           </div>
         </div>
@@ -1175,7 +1175,7 @@
               <span>Retrato ejecutivo y marca personal para directivos en Monterrey.</span>
             </button>
             <button type="button" role="tab" class="division-row reveal" aria-selected="false" data-div="biometrics">
-              <strong>Captoora Biometrics</strong>
+              <strong>Captoora BioGen · Biometrics</strong>
               <span>Registro anatómico y recomposición con iluminación direccional.</span>
             </button>
             <button type="button" role="tab" class="division-row reveal" aria-selected="false" data-div="signature">
@@ -1243,7 +1243,7 @@
             <a href="reservar.html" class="btn-secondary">Reservar</a>
           </div>
           <div class="rate-row reveal">
-            <div class="rate-name">Captoora Biometrics</div>
+            <div class="rate-name">Captoora BioGen · Biometrics</div>
             <div class="rate-desc">Diagnóstico anatómico y deportivo con iluminación rim light de alta definición.</div>
             <div class="rate-price">$1,850 MXN</div>
             <a href="captoora_biometrics.html" class="btn-secondary">Entrar</a>
@@ -1495,11 +1495,43 @@
          ---------------------------------------------------------------------- */
       const GALLERIES = [
         {
+          title: 'Joan · Captoora BioGen',
+          desc: 'Nueva temporada — Álbum oficial BioGen (155 fotos)',
+          img: 'https://drive.google.com/thumbnail?id=1IgcY20KEn3iuvQke0_j8-OWvp9wM3Oqr&sz=w1400',
+          url: 'captoora_biometrics.html',
+          layout: 'gallery-item--half',
+          cta: 'Abrir BioGen'
+        },
+        {
+          title: 'Joan · BioGen Claroscuro',
+          desc: 'Esculpido monocromático en estudio — Álbum oficial',
+          img: 'https://drive.google.com/thumbnail?id=1FBKFr7tWzAvYBZnl5EBruY3MPn38VGym&sz=w1400',
+          url: 'https://drive.google.com/drive/folders/15QkHlXZW_hryVY_PatMCAiiWJ00Zjlv8?usp=drive_link',
+          layout: 'gallery-item--half',
+          cta: 'Ver en Drive'
+        },
+        {
+          title: 'Joan · BioGen Full-Frame',
+          desc: 'Cuerpo completo con luz cenital — Captoora BioGen',
+          img: 'https://drive.google.com/thumbnail?id=182gpM_xCGaJ2iqrJkWeYcRp5qbhviVcf&sz=w1400',
+          url: 'captoora_biometrics.html',
+          layout: '',
+          cta: 'Abrir BioGen'
+        },
+        {
+          title: 'Editorial Ecuestre · Vestido Rojo',
+          desc: 'Temporada Captoora — Álbum oficial en Google Drive',
+          img: 'https://drive.google.com/thumbnail?id=1L_HpUeM1gLD1868Pol3JrFnh8URMxJ8o&sz=w1400',
+          url: 'https://drive.google.com/drive/folders/15QkHlXZW_hryVY_PatMCAiiWJ00Zjlv8?usp=drive_link',
+          layout: '',
+          cta: 'Ver en Drive'
+        },
+        {
           title: 'Farmasi Studio · Gala y Fit',
           desc: 'Galería oficial autorizada en Pixieset',
           img: 'https://images.pixieset.com/722894621/c0ebad240b6e96df054761832264f2d8-cover.jpg',
           url: 'https://galeria.captoora.studio/farmasistudiogalaandfit/',
-          layout: 'gallery-item--half',
+          layout: '',
           cta: 'Abrir en Pixieset'
         },
         {
@@ -1507,7 +1539,7 @@
           desc: 'Galería oficial autorizada en Pixieset',
           img: 'https://images.pixieset.com/809207721/9df9cd5342e77c188b6893f15122bfbe-cover.jpg',
           url: 'https://galeria.captoora.studio/farmasistudiojanethernandez/',
-          layout: 'gallery-item--half',
+          layout: '',
           cta: 'Abrir en Pixieset'
         },
         {
@@ -1555,7 +1587,7 @@
           desc: 'Estudio dark de alto contraste — Captoora Sports',
           img: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.45.09.png',
           url: 'captoora_sports.html',
-          layout: 'gallery-item--half',
+          layout: '',
           cta: 'Ver Sports'
         },
         {
@@ -1563,7 +1595,7 @@
           desc: 'Fotografía deportiva de alta velocidad — Captoora Sports',
           img: 'assets/signature_moments/Screen Shot 2026-11-12 at 7.43.55.png',
           url: 'captoora_sports.html',
-          layout: 'gallery-item--half',
+          layout: '',
           cta: 'Ver Sports'
         }
       ];
@@ -1759,11 +1791,11 @@
           cta: 'Ver Captoora Corp'
         },
         biometrics: {
-          img: 'assets/biometrics_athlete_rimlight.jpg',
-          alt: 'Captoora Biometrics — Iluminación direccional',
+          img: 'https://drive.google.com/thumbnail?id=1IgcY20KEn3iuvQke0_j8-OWvp9wM3Oqr&sz=w1400',
+          alt: 'Captoora BioGen — Joan iluminación direccional en estudio',
           copy: 'Seguimiento fotográfico de recomposición física y simetría con iluminación calibrada en estudio.',
           href: 'captoora_biometrics.html',
-          cta: 'Ver Biometrics'
+          cta: 'Ver Captoora BioGen'
         },
         signature: {
           img: 'https://images.pixieset.com/944230031/0d47807386c19e2009207e5f1ce04c51-cover.jpg',
