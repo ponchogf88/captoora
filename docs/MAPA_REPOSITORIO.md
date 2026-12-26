@@ -66,3 +66,5 @@ Sus precios, direcciones, fechas, descuentos y anticipos deben cotejarse contra
 - Plan comercial vigente: campaigns/campana-navidad-2026/PLAN_VENTAS_DICIEMBRE_2026.md.
 - Reserva comercial: reservar.html; home: index.html. La home tiene paquetes estáticos: js/config.js por sí solo no actualiza toda la web.
 - campana_navidad_2026.html y tablero_operativo_navidad_manychat.html son herramientas operativas históricas, no destinos publicitarios.
+
+[Guía de continuidad de producción BIOGEN](BIOGEN_CONTINUIDAD.md)
