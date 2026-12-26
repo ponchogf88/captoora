@@ -1,4 +1,7 @@
 # Captoora BioGen: "Clona tu Prime"
+
+> **Antecedente conceptual.** Para el seguimiento fotográfico, consulta la [ficha pública de CAPTOORA BIOGEN](../biogen/README.md). Este manifiesto describe una propuesta de clonación digital y no acredita la disponibilidad de sus prestaciones.
+
 > **Manifiesto de Producto & Membresía Mensual de Clonación Biométrica**
 > **Fundador & Caso de Estudio #1:** Jesús Alfonso Gutiérrez Flores (Chuy)
 > **Ecosistema:** Captoora Studio (Set Colinas de San Jerónimo 11) + Grok + Antigravity (Google DeepMind)
@@ -67,7 +70,7 @@ Ninguna tecnología se vende sin probarse primero en carne propia. Chuy es el **
 
 ---
 
-## 3. Modelo de Negocio: Membresía Recurrente Mensual (MRR)
+## 5. Modelo de Negocio: Membresía Recurrente Mensual (MRR)
 
 Captoora BioGen no es un servicio de pago único. Es un **programa de suscripción mensual**:
 
@@ -80,7 +83,7 @@ Captoora BioGen no es un servicio de pago único. Es un **programa de suscripci�
 
 ---
 
-## 4. El Blindaje Legal & Ciberseguridad (La Ventaja Injusta)
+## 6. El Blindaje Legal & Ciberseguridad (La Ventaja Injusta)
 
 Al ser Chuy abogado especialista en Ciberseguridad y Derecho Digital, Captoora BioGen cuenta con lo que ningún otro estudio de fotografía o agencia de IA puede ofrecer: **absoluta certeza jurídica y blindaje de datos**.
 
@@ -98,7 +101,7 @@ Para que tanto el cliente como el estudio operen con total tranquilidad:
 
 ---
 
-## 5. El Tridente Operativo
+## 7. El Tridente Operativo
 
 ```
        ┌──────────────────────────────────────────────┐

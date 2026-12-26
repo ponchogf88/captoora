@@ -12,6 +12,12 @@
 En caso de contradicción, detener la publicación y cotejar los niveles 1–3. No resolver una
 contradicción eligiendo el documento más extenso o el más reciente por nombre.
 
+## CAPTOORA BIOGEN
+
+La [ficha pública](../biogen/README.md) reúne la descripción y el contacto. El [portafolio](../captoora_biometrics.html) conserva su ruta histórica para mantener los enlaces del sitio.
+
+El [manifiesto «Clona tu Prime»](CAPTOORA_BIOGEN_CLONA_TU_PRIME.md) y el [proyecto Biometrics & Bio-Club](../CAPTOORA_BIOMETRICS/README.md) son antecedentes conceptuales. Para identificar la oferta de seguimiento fotográfico, empieza por la ficha pública.
+
 ## Carpetas activas
 
 | Ruta | Función |

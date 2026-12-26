@@ -1,0 +1,4 @@
+# Solo se versiona la ficha pública y esta regla.
+*
+!.gitignore
+!README.md

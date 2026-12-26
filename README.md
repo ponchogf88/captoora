@@ -1,6 +1,10 @@
 # CAPTOORA
 Estudio fotográfico en Monterrey · **Momentos que permanecen.**
 
+## [CAPTOORA BIOGEN](biogen/README.md)
+
+Seguimiento fotográfico, portafolio y contacto del estudio.
+
 ## Continuar aquí · 9 diciembre 2026
 - [Estado actual](docs/ESTADO_ACTUAL.md): paquetes y bloqueos vigentes.
 - [Auditoría de proyectos, cursos y ramas](docs/AUDITORIA_CAPTOORA_2026-12-09.md).
