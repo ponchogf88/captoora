@@ -1348,7 +1348,7 @@
         keyLight.position.set(5, 6, 8);
         scene.add(keyLight);
 
-        const rimLime = new THREE.PointLight(0xccff00, 0.55, 16);
+        const rimLime = new THREE.PointLight(0xff5f00, 0.55, 16);
         rimLime.position.set(4.5, 2.5, 4);
         scene.add(rimLime);
 
@@ -1369,8 +1369,8 @@
         });
 
         const limeAccent = new THREE.MeshStandardMaterial({
-          color: 0x99bf00,
-          emissive: 0x3b4a00,
+          color: 0x007a4d,
+          emissive: 0x003d26,
           emissiveIntensity: 0.22,
           metalness: 0.5,
           roughness: 0.3
@@ -1388,6 +1388,7 @@
           mesh.position.z = cfg.z;
           group.add(mesh);
         });
+        new THREE.TextureLoader().load('assets/CAPTOORA_FAVICON_512x512.png',tex=>{const logo3d=new THREE.Mesh(new THREE.PlaneGeometry(3.4,3.4),new THREE.MeshStandardMaterial({map:tex,transparent:true,metalness:.9,roughness:.18,emissive:0x001a66,emissiveIntensity:.45,side:THREE.DoubleSide}));logo3d.position.z=.65;logo3d.name='captoora-logo-3d';group.add(logo3d);});
 
         // 8-blade sculptural iris aperture
         const blades = [];
