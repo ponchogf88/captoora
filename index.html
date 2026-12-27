@@ -1376,7 +1376,6 @@
           mesh.position.z = cfg.z;
           group.add(mesh);
         });
-        new THREE.TextureLoader().load('assets/CAPTOORA_FAVICON_512x512.png',tex=>{const logo3d=new THREE.Mesh(new THREE.PlaneGeometry(3.4,3.4),new THREE.MeshStandardMaterial({map:tex,transparent:true,metalness:.9,roughness:.18,emissive:0x001a66,emissiveIntensity:.45,side:THREE.DoubleSide}));logo3d.position.z=.65;logo3d.name='captoora-logo-3d';group.add(logo3d);});
 
         // 8-blade sculptural iris aperture
         const blades = [];
