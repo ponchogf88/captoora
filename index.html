@@ -274,7 +274,7 @@
     }
 
     #captoora-3d-stage {
-      position: absolute;
+      position: fixed;
       inset: 0;
       width: 100%;
       height: 100%;
@@ -1447,8 +1447,8 @@
           curX += (targetX - curX) * 0.05;
           curY += (targetY - curY) * 0.05;
           group.rotation.y = curX + Math.sin(t * 0.0003) * 0.14;
-          group.rotation.x = curY + scrollRatio * 0.35;
-          group.rotation.z = scrollRatio * 0.6 + t * 0.00008;
+          group.rotation.x = curY;
+          group.rotation.z = t * 0.00008;
           const irisOpen = 0.68 + scrollRatio * 0.38 + Math.sin(t * 0.0008) * 0.06;
           for (let i = 0; i < blades.length; i++) {
             blades[i].rotation.z = irisOpen;
