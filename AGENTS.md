@@ -16,6 +16,16 @@ Marca: **Captoora** (Captura + doble O)
 
 ---
 
+## Crecimiento: YouTube y GitHub
+
+El plan aprobado (16 dic 2026 al 14 ene 2027) y el manual para ejecutarlo viven en [`growth/AGENTS.md`](growth/AGENTS.md). La misión de septiembre 2026, más abajo, ya está cerrada. Este plan es el encargo vigente.
+
+Un agente nuevo, de cualquier herramienta, empieza por [`growth/ARRANQUE.md`](growth/ARRANQUE.md): lee el manual, toma la siguiente tarea pendiente de [`growth/TRACKER.md`](growth/TRACKER.md), la hace, la registra y abre un PR. Antes de cerrar deja el tracker y el log al día. Esa regla de relevo permite que la siguiente herramienta siga exactamente donde se quedó, aunque a esta se le haya acabado la cuota.
+
+Nada de ese plan se publica sin el OK explícito de Poncho.
+
+---
+
 ## Misión histórica (cerrada: miércoles 23 sep 2026, 19:00)
 
 Inaugurar el estudio físico en Colinas de San Jerónimo 11 con presencia digital *creíble*, no con un growth engine inflado.
